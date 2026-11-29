@@ -1,7 +1,174 @@
 {
   "year": "2026",
-  "totalArticles": 3804,
+  "totalArticles": 3819,
   "articles": [
+    {
+      "id": "news-542312b91828",
+      "title": "「 ちいかわ 」×コスメブランド「minum」平成文具みたいなアイライナーが登場！ - キャララボ",
+      "url": "https://charalab.com/143181/",
+      "source": "charalab.com",
+      "publishedAt": "2026-09-22T23:01:06.000Z",
+      "summary": "グラフィック. Information. □ 発売 日全国のドラッグストア ちいかわらんど ：2026年9月下旬より順次販売開始※ ...",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-0005ed10c39c",
+      "title": "興収146億円超「 ちいかわ 」の世界は かわいいけど世知辛い - 東京新聞",
+      "url": "https://www.tokyo-np.co.jp/article/517152?rct=culture",
+      "source": "tokyo-np.co.jp",
+      "publishedAt": "2026-09-22T22:33:46.000Z",
+      "summary": "人魚の島に赴いた ちいかわ たち一行が、島に住む巨大な人魚の精霊「セイレーン」の討伐計画に巻き込まれる。 ちいかわ の関連 イベント は国内外で開催され、東京",
+      "category": "anime",
+      "tags": []
+    },
+    {
+      "id": "news-999b89dbbebe",
+      "title": "「 ちいかわ 」2026ハロウィンデザインが「Talking ODM」に 期間限定 で追加！えだまめくり ...",
+      "url": "https://www.inside-games.jp/article/img/2026/09/23/188135/1774490.html",
+      "source": "inside-games.jp",
+      "publishedAt": "2026-09-22T22:27:25.000Z",
+      "summary": "「 ちいかわ 」2026ハロウィンデザインが「Talking ODM」に 期間限定 ... イベント",
+      "category": "goods",
+      "tags": [
+        "ポップアップ",
+        "限定"
+      ]
+    },
+    {
+      "id": "news-101e9c19e826",
+      "title": "【動画】上海の一等地に超巨大「 ちいかわ 」出現。中国 イベント に通りかかったら本気度が凄すぎた",
+      "url": "https://0115765.com/archives/205949",
+      "source": "0115765.com",
+      "publishedAt": "2026-09-22T20:28:28.000Z",
+      "summary": "しかし、現在開催されている ちいかわイベント の会場は上海静安嘉里中心 ... 「 ちいかわ 」 コラボ シュークリーム、好評につき第2弾 発売 ！作中の“むちゃ ...",
+      "category": "event",
+      "tags": []
+    },
+    {
+      "id": "news-88497b84ab3c",
+      "title": "【映画動員ランキング】初登場『映画 ちいかわ 』が首位獲得 の動画・映像（1/1） - ぴあエンタメ情報",
+      "url": "https://lp.p.pia.jp/article/news/499824/video-gallery/index.html?id=1",
+      "source": "lp.p.pia.jp",
+      "publishedAt": "2026-09-22T18:54:43.000Z",
+      "summary": "ちいかわ 』が首位獲得 の ... イベント . 映画館を探す. エリアから探す. 現在地から探す. 記事を読む. 映画 ...",
+      "category": "goods",
+      "tags": [
+        "映画"
+      ]
+    },
+    {
+      "id": "news-a050fe153368",
+      "title": "しまむらで「 ちいかわ 」グッズが9月23日15時より再販！ワンポイント刺繍が可愛いソックス",
+      "url": "https://www.excite.co.jp/news/article/Inside_188122/",
+      "source": "excite.co.jp",
+      "publishedAt": "2026-09-22T18:11:42.000Z",
+      "summary": "GUで「 ちいかわ 」 コラボ グッズが11月 発売 ！“雪の日”テーマのおでかけ着、ルームウェアなど豊富なラインナップ 「 ちいかわ くりまんじゅうだらけくじ ...",
+      "category": "collab",
+      "tags": []
+    },
+    {
+      "id": "news-43922af71d18",
+      "title": "「ぼくらの島二郎が150億の男になった！」『映画 ちいかわ 人魚の島のひみつ』が興収158.4億突破 ...",
+      "url": "https://times.abema.tv/articles/-/10274512",
+      "source": "times.abema.tv",
+      "publishedAt": "2026-09-22T17:56:46.000Z",
+      "summary": "映画 ちいかわ 人魚の島のひみつ』が興収158.4億突破で2026年のNo.1に ... コラボ ビジュアルが話題. 「赤子を抱いてるのかと」「夫婦じゃん…」とファン ...",
+      "category": "anime",
+      "tags": [
+        "映画",
+        "人魚の島"
+      ]
+    },
+    {
+      "id": "news-ab1851a9a9a2",
+      "title": "雨続きのシルバーウィーク 屋内プールの「ハワイアンズ」賑わう ちいかわイベント も大盛況",
+      "url": "https://news.yahoo.co.jp/articles/5a5a4a9541f0771da6f2aaf875e86e940c9d20de",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-09-22T17:37:31.000Z",
+      "summary": "雨続きのシルバーウィーク 屋内プールの「ハワイアンズ」賑わう ちいかわイベント も大盛況 ... コラボ も 福島",
+      "category": "event",
+      "tags": []
+    },
+    {
+      "id": "news-9b8c3e681fad",
+      "title": "しまむらで「 ちいかわ 」グッズが9月23日15時より再販！ワンポイント刺繍が可愛いソックス",
+      "url": "https://www.inside-games.jp/article/img/2026/09/22/188122/1774809.html",
+      "source": "inside-games.jp",
+      "publishedAt": "2026-09-22T15:42:55.000Z",
+      "summary": "カードゲーム ... しまむらで「 ちいかわ 」グッズが9月23日15時より再販！ワンポイント刺繍が ...",
+      "category": "collab",
+      "tags": []
+    },
+    {
+      "id": "news-130e2848ee0f",
+      "title": "グミは“人魚の形”…！「映画 ちいかわ ダイカットステッカー付きグミ」に、島二郎や捕まった ...",
+      "url": "https://news.infoseek.co.jp/article/inside_188130/",
+      "source": "news.infoseek.co.jp",
+      "publishedAt": "2026-09-22T15:24:20.000Z",
+      "summary": "ちいかわ ダイカットステッカー付きグミ」を9月28日より全国量販店の菓子売場等にて 発売 ... 「 ちいかわ 」ひんやりアイテムなど 新商品 が本日8月21日11時 発売 ！T ...",
+      "category": "anime",
+      "tags": [
+        "映画"
+      ]
+    },
+    {
+      "id": "news-1aa5a335c424",
+      "title": "グミは“人魚の形”…！「映画 ちいかわ ダイカットステッカー付きグミ」に、島二郎や捕まった ...",
+      "url": "https://news.yahoo.co.jp/articles/aa32e7c5f8cbc21e1db9a1deaa5b0b006c8cc8a3",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-09-22T15:16:17.000Z",
+      "summary": "「 ちいかわ 」ひんやりアイテムなど 新商品 が本日8月21日11時 発売 ！Tシャツ ... くら寿司で「 ちいかわ 」 コラボ 第4弾が開催！初の“湯呑み”やお寿司 ...",
+      "category": "anime",
+      "tags": [
+        "映画"
+      ]
+    },
+    {
+      "id": "news-36548db4af32",
+      "title": "「 ちいかわ 」ボンボンドロップシール＆ハロウィンマスコットがキュート ... - インサイド",
+      "url": "https://www.inside-games.jp/article/2026/09/22/188125.html",
+      "source": "inside-games.jp",
+      "publishedAt": "2026-09-22T14:42:41.000Z",
+      "summary": "サービスは、「 ちいかわ 」 新商品 を9月25日11時より ちいかわマーケット にて 発売 します。 ... コラボ 第2弾開始！ ちいかわ ボトルデザインの ...",
+      "category": "other",
+      "tags": [
+        "ぬいぐるみ"
+      ]
+    },
+    {
+      "id": "news-997e775f2362",
+      "title": "【#雑談/#切り抜き 】くら寿司で ちいかわコラボ やってると聞いたので - YouTube",
+      "url": "https://youtu.be/QO6LBRzaSRU",
+      "source": "youtu.be",
+      "publishedAt": "2026-09-22T12:42:08.000Z",
+      "summary": "【#雑談/#切り抜き 】くら寿司で ちいかわコラボ やってると聞いたので ... 【セイカの裏側53】 ちいかわ 声優たちと楽しい親子旅. めざましテレビチャンネル ...",
+      "category": "collab",
+      "tags": []
+    },
+    {
+      "id": "news-8295a73d60a8",
+      "title": "ちいかわ ベーカリーが沖縄に登場 限定 ちいかわ 黒糖食パンも 発売 | チバテレ＋プラス",
+      "url": "https://www.chiba-tv.com/plus/detail/2026092033541",
+      "source": "chiba-tv.com",
+      "publishedAt": "2026-09-22T10:38:43.000Z",
+      "summary": "ちいかわ ベーカリーが沖縄に登場 限定 ちいかわ 黒糖食パンも 発売 . あとなび ... 【 新商品 ！】チュバチュバワンダーランドに子育てグッズが登場☆. 2026年 ...",
+      "category": "goods",
+      "tags": [
+        "パン",
+        "限定"
+      ]
+    },
+    {
+      "id": "news-e23c3b99feeb",
+      "title": "雨続きのシルバーウィーク 屋内プールの「ハワイアンズ」賑わう ちいかわイベント も大盛況",
+      "url": "https://www.fukushima-tv.co.jp/localnews/2026/09/2026092200000008.html",
+      "source": "fukushima-tv.co.jp",
+      "publishedAt": "2026-09-22T10:35:15.000Z",
+      "summary": "さらにシルバーウィークには、人気キャラクター「 ちいかわ 」の イベント も。写真撮影会が行われ、訪れた人たちからは「 ちいかわ の後ろ姿がかわいかったです ...",
+      "category": "event",
+      "tags": []
+    },
     {
       "id": "news-5da8c1d46906",
       "title": "“りくりゅう”に“ ちいかわ ”も「恒例 鬼木棚田まつり」 かかし約110体が今年の世相反映《長崎》",
