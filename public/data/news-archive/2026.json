@@ -1,7 +1,231 @@
 {
   "year": "2026",
-  "totalArticles": 3900,
+  "totalArticles": 3920,
   "articles": [
+    {
+      "id": "news-d3d7a13dc841",
+      "title": "かわいすぎるピンクのオキシクリーン！「 ちいかわ パッケージ」が数量限定で全国 発売",
+      "url": "https://report.iko-yo.net/articles/33824",
+      "source": "report.iko-yo.net",
+      "publishedAt": "2026-09-25T05:44:21.000Z",
+      "summary": "販売されるのは、全国のドラッグストアやホームセンター、スーパーなど。 ECサイトや「 ちいかわマーケット 」「 ちいかわらんど 」でも購入できます。 「オキシ漬け ...",
+      "category": "goods",
+      "tags": [
+        "限定"
+      ]
+    },
+    {
+      "id": "news-5541311c0478",
+      "title": "クラシコ－3日ぶり反落 医療用ユニフォームの「 ちいかわ 」コレクションを 発売 | 個別記事 | ニュース",
+      "url": "https://www.traders.co.jp/news/article/1_2202868",
+      "source": "traders.co.jp",
+      "publishedAt": "2026-09-25T05:40:45.000Z",
+      "summary": "同社は、医療従事者のための医療用ユニフォームクラシコ「 ちいかわ 」コレクションを、2026年10月1日よりクラシコ公式オンラインストアおよび直営店舗にて 発売 ...",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-cbd1e4c92d44",
+      "title": "『 ちいかわ 』×「オキシクリーン」夢の コラボ が実現！ 黒い流れ星も描かれたピンクのデザインで ...",
+      "url": "https://news.livedoor.com/topics/detail/32407433/",
+      "source": "news.livedoor.com",
+      "publishedAt": "2026-09-25T05:29:31.000Z",
+      "summary": "発売 ... 『 ちいかわ 』×「オキシクリーン」夢の コラボ が実現！ 黒い流れ星も描かれた ...",
+      "category": "collab",
+      "tags": []
+    },
+    {
+      "id": "news-a90801e27736",
+      "title": "ちいかわ POP UP STORE 福岡三越で開催決定！ - 西日本新聞",
+      "url": "https://www.nishinippon.co.jp/item/1541738/",
+      "source": "nishinippon.co.jp",
+      "publishedAt": "2026-09-25T05:20:18.000Z",
+      "summary": "イベント 開催記念グッズや 新商品 など、 ちいかわ グッズが盛りだくさん！今回 ... グッズや コラボ カフェ、企業とのコラボレーションなど幅広い展開を続けています。",
+      "category": "event",
+      "tags": [
+        "ポップアップ"
+      ]
+    },
+    {
+      "id": "news-46b0e9639871",
+      "title": "漫画にも登場したオキシクリーンがピンクの「 ちいかわ パッケージ」になって登場！ - 時事通信",
+      "url": "https://www.jiji.com/jc/article?k=000000322.000009939&g=prt",
+      "source": "jiji.com",
+      "publishedAt": "2026-09-25T05:08:26.000Z",
+      "summary": "写真 ... 企業 コラボ など幅広く展開しており、講談社から書籍「 ちいかわ なんか小さくてかわいいやつ」が8巻まで 発売 中。",
+      "category": "manga",
+      "tags": [
+        "漫画"
+      ]
+    },
+    {
+      "id": "news-08451d97db93",
+      "title": "『 ちいかわ 』新作アニメ放送一時休止へ 再開は来年1月 10月からリバイバル放送",
+      "url": "https://www.oricon.co.jp/news/2482254/photo/2/",
+      "source": "oricon.co.jp",
+      "publishedAt": "2026-09-25T04:30:29.000Z",
+      "summary": "新商品 にネットざわつく「これ全部揃えたい」「まじで悩む」. 2026-09-08 ... 試写会、登壇 イベント 、サインチェキなどプレゼント！ プレゼント特集 ...",
+      "category": "anime",
+      "tags": [
+        "アニメ"
+      ]
+    },
+    {
+      "id": "news-f8644dc4f916",
+      "title": "クラシコ「 ちいかわ 」コレクションが登場。医療現場に馴染む上品な4色のスクラブ ... - NEWSCAST",
+      "url": "https://newscast.jp/smart/news/6175318",
+      "source": "newscast.jp",
+      "publishedAt": "2026-09-25T03:14:01.000Z",
+      "summary": "をコンセプトにしたスクラブライン「Scrub Canvas Club」において、クラシコ「 ちいかわ 」スペシャルコレクションを、2026年10月1日(木)より 発売 いたします。",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-178ad5eb6b18",
+      "title": "クラシコ「 ちいかわ 」コレクションが登場。医療現場に馴染む上品な4色のスクラブ ... - アットプレス",
+      "url": "https://www.atpress.ne.jp/news/6175318",
+      "source": "atpress.ne.jp",
+      "publishedAt": "2026-09-25T03:10:12.000Z",
+      "summary": "をコンセプトにしたスクラブライン「Scrub Canvas Club」において、クラシコ「 ちいかわ 」スペシャルコレクションを、2026年10月1日(木)より 発売 いたします。 本 ...",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-e21fff0af48b",
+      "title": "漫画にも登場したオキシクリーンがピンクの「 ちいかわ パッケージ」になって登場！ - PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000322.000009939.html",
+      "source": "prtimes.jp",
+      "publishedAt": "2026-09-25T03:07:47.000Z",
+      "summary": "企業 コラボ など幅広く展開しており、講談社から書籍「 ちいかわ なんか小さくてかわいいやつ」が8巻まで 発売 中。 ... イベント",
+      "category": "manga",
+      "tags": [
+        "漫画"
+      ]
+    },
+    {
+      "id": "news-98dccdffcffc",
+      "title": "ちいかわ 人気、栃木県でも拡大 レモン牛乳 コラボ グッズ品薄に 「うさぎ」は超レア？ - 47NEWS",
+      "url": "https://www.47news.jp/14989544.html",
+      "source": "47news.jp",
+      "publishedAt": "2026-09-25T02:45:01.000Z",
+      "summary": "ちいかわ 人気、栃木県でも拡大 レモン牛乳 コラボ グッズ品薄に 「うさぎ」は超レア？ 「映画 ちいかわ ...",
+      "category": "collab",
+      "tags": [
+        "うさぎ"
+      ]
+    },
+    {
+      "id": "news-edfb3cab0f57",
+      "title": "ちいかわ 人気、栃木県でも拡大 レモン牛乳 コラボ グッズ品薄に 「うさぎ」は超レア？ - 下野新聞",
+      "url": "https://www.shimotsuke.co.jp/articles/-/1426623",
+      "source": "shimotsuke.co.jp",
+      "publishedAt": "2026-09-25T02:33:05.000Z",
+      "summary": "コラボ した商品が特に人気のようだ。 栃木県関連の ちいかわ ... イベント など速報でとちぎの「今」が分かる. さらにスタンダードプラン ...",
+      "category": "collab",
+      "tags": [
+        "うさぎ"
+      ]
+    },
+    {
+      "id": "news-a77baa5ed792",
+      "title": "ちいかわコラボ がかわいい 川越で楽しむ菓子屋横丁 - BAILA - HAPPY PLUS",
+      "url": "https://baila.hpplus.jp/blogs/mitsuma_risa/83458",
+      "source": "baila.hpplus.jp",
+      "publishedAt": "2026-09-25T02:18:18.000Z",
+      "summary": "ちいかわコラボ がかわいい 川越で楽しむ菓… 2026.9.25. ちいかわコラボ が ... コスメ ...",
+      "category": "collab",
+      "tags": []
+    },
+    {
+      "id": "news-1424667ccb35",
+      "title": "パラレルワールド！？「 ちいかわ 」アニメで話題の「強くなったハチワレ」などマスコット全4種が ...",
+      "url": "https://www.inside-games.jp/article/2026/09/25/188221.html",
+      "source": "inside-games.jp",
+      "publishedAt": "2026-09-25T01:27:31.000Z",
+      "summary": "サービスは、「パラレルワールド！？ マスコット（全4種）」を9月28日18時より ちいかわマーケット にて受注販売開始します。",
+      "category": "anime",
+      "tags": [
+        "ハチワレ",
+        "ぬいぐるみ",
+        "アニメ"
+      ]
+    },
+    {
+      "id": "news-4f50f60c380c",
+      "title": "三上悠亜 デニムのミニスカ“ ちいかわ 2回目”ショット披露に「オシャレで素敵」「スタイル良くて ...",
+      "url": "https://www.sponichi.co.jp/entertainment/news/2026/09/25/kiji/20260925s00041000071000c.html",
+      "source": "sponichi.co.jp",
+      "publishedAt": "2026-09-24T23:36:03.000Z",
+      "summary": "SEKAI NO OWARI新聞 発売 ライブ全編撮り下ろし 終演直後４ショット特大ポスター付き ... ボンドロ ミセスとの コラボ シール販売巡り謝罪 サイトへのアクセス集中で ...",
+      "category": "other",
+      "tags": []
+    },
+    {
+      "id": "news-c2edb7ea475d",
+      "title": "minumと ちいかわ が初 コラボ 持ち歩きたくなる限定アイライナーが 発売 | チバテレ＋プラス",
+      "url": "https://www.chiba-tv.com/plus/detail/2026092041078",
+      "source": "chiba-tv.com",
+      "publishedAt": "2026-09-24T23:34:26.000Z",
+      "summary": "minumと ちいかわ が初 コラボ ♡持ち歩きたくなる限定アイライナーが 発売 ... 【 新商品 ！】チュバチュバワンダーランドに子育てグッズが登場☆. 2026年03月13日 ...",
+      "category": "collab",
+      "tags": [
+        "限定"
+      ]
+    },
+    {
+      "id": "news-24b7fd370963",
+      "title": "77歳・糸井重里『 ちいかわ 』表情豊かなイラスト描く「スケッチが上手」「かわいい！」",
+      "url": "https://www.nack5.co.jp/oricon/2482092/",
+      "source": "nack5.co.jp",
+      "publishedAt": "2026-09-24T23:11:42.000Z",
+      "summary": "LINE. オリコンニュースORICON NEWS. 77歳 糸井重里『 ちいかわ 』表情豊かな ...",
+      "category": "other",
+      "tags": []
+    },
+    {
+      "id": "news-9f37072d889e",
+      "title": "ミニュムが「 ちいかわ 」と コラボ チャーム付きのアイライナーを 発売",
+      "url": "https://www.fashionsnap.com/article/2026-09-25/chikawa-minum/",
+      "source": "fashionsnap.com",
+      "publishedAt": "2026-09-24T23:09:10.000Z",
+      "summary": "ミニュムが「 ちいかわ 」と コラボ チャーム付きのアイライナーを 発売 ... 「スタージュエリー」がカスタマイズを 期間限定 で実施 12星座をジュエリーに.",
+      "category": "collab",
+      "tags": []
+    },
+    {
+      "id": "news-dad6db3d096d",
+      "title": "minumと ちいかわ が初 コラボ 持ち歩きたくなる限定アイライナーが 発売 （cocotte）",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/cocotte/trend/cocotte-629690",
+      "source": "topics.smt.docomo.ne.jp",
+      "publishedAt": "2026-09-24T22:34:42.000Z",
+      "summary": "minumと ちいかわ が初 コラボ ♡持ち歩きたくなる限定アイライナーが 発売 ... 新商品 &話題のコンビニスイーツ",
+      "category": "collab",
+      "tags": [
+        "限定"
+      ]
+    },
+    {
+      "id": "news-68cd9c1ba5d6",
+      "title": "minumと ちいかわ が初 コラボ 持ち歩きたくなる限定アイライナーが 発売 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-629690",
+      "source": "topics.smt.docomo.ne.jp",
+      "publishedAt": "2026-09-24T22:34:36.000Z",
+      "summary": "minumと ちいかわ が初 コラボ ♡持ち歩きたくなる限定アイライナーが 発売 ... 新商品 &話題のコンビニスイーツ",
+      "category": "collab",
+      "tags": [
+        "限定"
+      ]
+    },
+    {
+      "id": "news-56ddb1974195",
+      "title": "WAON POINTが「 ちいかわ 」と コラボ 、LINE絵文字を無料配布（イオンマーケティング）",
+      "url": "https://paymentnavi.com/paymentnews/182774.html",
+      "source": "paymentnavi.com",
+      "publishedAt": "2026-09-24T22:33:27.000Z",
+      "summary": "WAON POINTが「 ちいかわ 」と コラボ 、LINE絵文字を無料配布（イオンマーケティング）. Facebook. X. 2026年9月25日7:30（JST）. 【日本】イオンマーケティング ...",
+      "category": "collab",
+      "tags": []
+    },
     {
       "id": "news-9a30136fabc4",
       "title": "アニメ「 ちいかわ 」新作を一時休止、リバイバル放送へ | スマートニュース - SmartNews",
