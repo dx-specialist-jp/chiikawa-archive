@@ -1,7 +1,143 @@
 {
   "year": "2026",
-  "totalArticles": 3974,
+  "totalArticles": 3986,
   "articles": [
+    {
+      "id": "news-c41accc304e8",
+      "title": "ちいかわ やハチワレたちが大集合！9月28日 発売 書店で買える『 ちいかわ なにがでるかな？シール ...",
+      "url": "https://article.auone.jp/9704f705-f7f2-432e-a15d-2213b5459d34",
+      "source": "article.auone.jp",
+      "publishedAt": "2026-09-27T03:14:22.000Z",
+      "summary": "ちいかわ やハチワレたちが大集合！9月28日 発売 書店で買える『 ちいかわ なにがでるかな？シールコレクション』全9種の豪華ラインナップ. めざましmedia.",
+      "category": "goods",
+      "tags": [
+        "ハチワレ"
+      ]
+    },
+    {
+      "id": "news-59dad96756e0",
+      "title": "ちいかわ のイラストを一新したウインナー第3弾が 発売 - Infoseek 楽天",
+      "url": "https://news.infoseek.co.jp/article/oshitimes_132025/",
+      "source": "news.infoseek.co.jp",
+      "publishedAt": "2026-09-27T03:12:36.000Z",
+      "summary": "モンチッチとハローキティの限定 コラボ アイテム全5種が 発売 中",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-08701e07a4f7",
+      "title": "ちいかわ 、ハチワレ、うさぎたちが医療の現場に！上品＆さりげなくデザインしたスクラブ ...",
+      "url": "https://news.infoseek.co.jp/article/animeanime_103275/",
+      "source": "news.infoseek.co.jp",
+      "publishedAt": "2026-09-27T03:12:36.000Z",
+      "summary": "コラボ スクラブで、 ちいかわ たちと一緒に今日という一日を乗り越えよう ... ちいかわ のイラストを ...",
+      "category": "other",
+      "tags": [
+        "ハチワレ",
+        "うさぎ"
+      ]
+    },
+    {
+      "id": "news-bf70cf1ba20f",
+      "title": "ちいかわ 、ハチワレ、うさぎたちが医療の現場に！上品＆さりげなくデザインしたスクラブ ...",
+      "url": "https://cho-animedia.jp/article/2026/09/27/63475.html",
+      "source": "cho-animedia.jp",
+      "publishedAt": "2026-09-27T03:12:27.000Z",
+      "summary": "「 ちいかわ 」のモチーフやキャラクターをデザインした医療用スクラブが登場。2026年10月1日（木）より、クラシコ公式オンラインストアほかにて 発売 される。",
+      "category": "other",
+      "tags": [
+        "ハチワレ",
+        "うさぎ"
+      ]
+    },
+    {
+      "id": "news-f1f179e17427",
+      "title": "ちいかわ のイラストを一新したウインナー第3弾が 発売 - ニコニコニュース",
+      "url": "https://news.nicovideo.jp/watch/nw19811263?news_ref=watch_50_nw19789877",
+      "source": "news.nicovideo.jp",
+      "publishedAt": "2026-09-27T03:10:13.000Z",
+      "summary": "ちいかわ のイラストを一新したウインナー第3弾が 発売 . 2026/09/27 12:01 推し ... コラボ アイテムが展開中",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-8ad86ec3d6d7",
+      "title": "ちいかわ やハチワレたちが大集合！9月28日 発売 書店で買える『 ちいかわ なにがでるかな？シール ...",
+      "url": "https://mezamashi.media/articles/-/351471",
+      "source": "mezamashi.media",
+      "publishedAt": "2026-09-27T03:04:57.000Z",
+      "summary": "イベント by PR TIMES ワタシの生き方 by PR TIMES めざましテレビ ... 9月28日 発売 書店で買える『 ちいかわ なにがでるかな？シールコレクション ...",
+      "category": "goods",
+      "tags": [
+        "ハチワレ"
+      ]
+    },
+    {
+      "id": "news-24e354e8fb88",
+      "title": "GUの「 ちいかわ 」 コラボ グッズが可愛すぎ！“雪の日”テーマのおでかけ着 - インサイド",
+      "url": "https://s.inside-games.jp/article/img/2026/09/26/188304/1781781.html",
+      "source": "s.inside-games.jp",
+      "publishedAt": "2026-09-27T01:40:29.000Z",
+      "summary": "GUと「 ちいかわ 」のコラボレーションが決定！第1弾が2026年11月20日、第2弾が11月27日に 発売 予定。 GUの「 ちいかわ 」 コラボ ... イベント 等」週1～接客ナシ ...",
+      "category": "collab",
+      "tags": []
+    },
+    {
+      "id": "news-24c34c62699b",
+      "title": "おばけな「 ちいかわ 」たちが可愛い！「 ちいかわ パーク」 新商品 をまとめてチェック",
+      "url": "https://news.yahoo.co.jp/articles/e906ef2008619fcc48ac1a6f608b79a7c4e983b9",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-09-27T00:21:00.000Z",
+      "summary": "「 ちいかわ パーク」 新商品 を10月2日11時より ちいかわマーケット にて 発売 します。 ◇ ... サントリー×「映画 ちいかわ 」 コラボ ...",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-c645e7ff477c",
+      "title": "ちいかわ のトラベルシリーズ第2弾が登場 旅行に便利な新作グッズ全6種（cocotte）",
+      "url": "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-629994?page=2",
+      "source": "topics.smt.docomo.ne.jp",
+      "publishedAt": "2026-09-27T00:19:33.000Z",
+      "summary": "関連記事. ALLIE× ちいかわコラボ 登場♡限定パッケージの日やけ止めが数量限定 発売 ... 期間限定 の『 コラボ シュークリーム』. ftn-fashion trend news-9/27(日) ...",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-18c4a0951a38",
+      "title": "ちいかわ 】作中で登場した『スイーツ』をイメージ！ 期間限定 の『 コラボ シュークリーム",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/ftnews/trend/ftnews-3360e7a2eac013ba5217589defba6c5106eb1c11",
+      "source": "topics.smt.docomo.ne.jp",
+      "publishedAt": "2026-09-27T00:13:31.000Z",
+      "summary": "期間限定 の『 コラボ シュークリーム』（ftn-fashion trend news-） 【モンテール】より、大人気キャラクター【 ちいかわ 】との「 コラボ ... 新商品 』「間違い ...",
+      "category": "collab",
+      "tags": [
+        "お菓子",
+        "ポップアップ",
+        "限定"
+      ]
+    },
+    {
+      "id": "news-5c8872fac589",
+      "title": "おばけな「 ちいかわ 」たちが可愛い！「 ちいかわ パーク」 新商品 をまとめてチェック",
+      "url": "https://article.auone.jp/07207ad8-9440-43eb-8b25-2b1d4381a9a5",
+      "source": "article.auone.jp",
+      "publishedAt": "2026-09-26T23:39:50.000Z",
+      "summary": "ちいかわマーケット にて、「 ちいかわ 」の世界に入り込める体験型施設「 ちいかわ パーク」 新商品 が 発売 。おばけな ちいかわ たちデザインのグッズが展開されます。",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-e2a515efef1b",
+      "title": "「映画 ちいかわ 」デザインの買い物袋を入手→底を見ると…… 「ヒェェ！」恐ろしい光景が230万 ...",
+      "url": "https://nlab.itmedia.co.jp/cont/articles/4014840/",
+      "source": "nlab.itmedia.co.jp",
+      "publishedAt": "2026-09-26T23:06:52.000Z",
+      "summary": "「映画 ちいかわ 人魚の島のひみつ」の コラボ カフェで配布された、ショッパーのデザインがX（Twitter）で話題です。投稿は記事執筆時点で232万回以上表示 ...",
+      "category": "anime",
+      "tags": [
+        "映画"
+      ]
+    },
     {
       "id": "news-35347f26143c",
       "title": "ホリエモン、映画 ちいかわ は「刺さる作品ではなかった」も…視聴者のコメントに「なるほどなぁ」",
