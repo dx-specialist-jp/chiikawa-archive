@@ -1,7 +1,123 @@
 {
   "year": "2026",
-  "totalArticles": 4004,
+  "totalArticles": 4014,
   "articles": [
+    {
+      "id": "news-6163096349fc",
+      "title": "ちいかわ ファン必見 福岡三越に「 ちいかわ POP UP STORE」が 期間限定 オープン！",
+      "url": "https://www.fukuoka-navi.jp/414328",
+      "source": "fukuoka-navi.jp",
+      "publishedAt": "2026-09-28T01:43:53.000Z",
+      "summary": "今回のPOP UP STOREは、2026年10月16日（金）から11月3日（火 祝）までの 期間限定 。会場は福岡三越9階となっており、 ちいかわ ファンには見逃せない イベント ...",
+      "category": "event",
+      "tags": [
+        "ポップアップ",
+        "限定"
+      ]
+    },
+    {
+      "id": "news-94ab103d0199",
+      "title": "『 ちいかわ 』キーホルダー感覚で持ち歩けるコスメが登場！ スライド式のパレット全4種 …",
+      "url": "https://news.yahoo.co.jp/articles/155068e03733c2f6417bdaecf1b990924a1641b3",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-09-28T01:21:44.000Z",
+      "summary": "ちいかわ 』をデザインした「CWキーリングコスメパレット」が、9月18日（金）から、全国のバラエティストアや「 ちいかわらんど 」などで 発売 ... コラボ ...",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-cd5484ead4d6",
+      "title": "有吉弘行、「 ちいかわ 」の内容を全く知らないと明かす「めざましテレビでやってるヤツ？」",
+      "url": "https://www.sponichi.co.jp/entertainment/news/2026/09/27/kiji/20260927s00041000425000c.html",
+      "source": "sponichi.co.jp",
+      "publishedAt": "2026-09-28T00:26:15.000Z",
+      "summary": "推しが見つかる!ダンス&ボーカル ... 」チケット販売スケジュールに誤植 きょう 発売 「ジャンプ」掲載内容に誤り 訂正 ...",
+      "category": "other",
+      "tags": []
+    },
+    {
+      "id": "news-042b4c5e64d2",
+      "title": "コンビニでも「映画 ちいかわ ダイカットステッカー付きグミ」が2026年9月28日に店頭 発売",
+      "url": "https://convenicheck.com/newitem/137324/",
+      "source": "convenicheck.com",
+      "publishedAt": "2026-09-27T23:27:10.000Z",
+      "summary": "コンビニでも「映画 ちいかわ ダイカットステッカー付きグミ」が2026年9月28日に店頭 発売 、島編(セイレーン編)で活躍するキャラの可愛いステッカーが全16種登場。",
+      "category": "goods",
+      "tags": [
+        "映画"
+      ]
+    },
+    {
+      "id": "news-2b4718736146",
+      "title": "草刈民代、「 ちいかわ 」“づくし”を報告「いろんなことを考えさせられました」SNSでも反響 ...",
+      "url": "https://limo.media/articles/-/139714",
+      "source": "limo.media",
+      "publishedAt": "2026-09-27T22:41:36.000Z",
+      "summary": "さらに、「くら寿司」の“ ちいかわコラボ ”が中止となったことにも触れ、夫の ... テレビアニメやグッズ、 イベント 、企業とのコラボレーションなど幅広く ...",
+      "category": "other",
+      "tags": []
+    },
+    {
+      "id": "news-20a2e8765fbe",
+      "title": "毎日『 ちいかわ 』描く77歳・糸井重里、新たな人気キャラ描き始める「いまは、やっぱりシーサー ...",
+      "url": "https://www.oricon.co.jp/news/2482829/photo/recommend/",
+      "source": "oricon.co.jp",
+      "publishedAt": "2026-09-27T22:27:36.000Z",
+      "summary": "『映画 ちいかわ 人魚の島のひみつ』公開記念グッズが7 10より順次 発売 セイレーン、島二郎、ヒトハ＆フタバらのマスコットも登場.",
+      "category": "other",
+      "tags": [
+        "シーサー"
+      ]
+    },
+    {
+      "id": "news-df2fdbbb1b5e",
+      "title": "ちいかわ オキシクリーン 1500g ちいかわ パッケージ - キャラグー",
+      "url": "https://charagoo.jp/collab/event/6d55c1150605/",
+      "source": "charagoo.jp",
+      "publishedAt": "2026-09-27T16:45:04.000Z",
+      "summary": "オキシクリーン 1500g ちいかわ パッケージ（ ちいかわ ）は開催予定です。 発売 ... キャラグー ちいかわ ちいかわ の コラボ",
+      "category": "other",
+      "tags": []
+    },
+    {
+      "id": "news-d9d116fbc950",
+      "title": "「映画 ちいかわ 人魚の島のひみつ」のダイカットステッカー付きグミが本日 発売 。人魚の形をした ...",
+      "url": "https://news.livedoor.com/topics/detail/32425849/",
+      "source": "news.livedoor.com",
+      "publishedAt": "2026-09-27T16:23:34.000Z",
+      "summary": "バンダイが「映画 ちいかわ 」グミを9月28日に194円で 発売 した。人魚の形をしたりんご味グミ3種とダイカットステッカー1枚がセット。ステッカーは ちいかわ",
+      "category": "goods",
+      "tags": [
+        "映画",
+        "人魚の島"
+      ]
+    },
+    {
+      "id": "news-e1d1bb3569f8",
+      "title": "「映画 ちいかわ 人魚の島のひみつ」のダイカットステッカー付きグミが本日 発売 。人魚の形をした ...",
+      "url": "https://www.excite.co.jp/news/article/game_watch_1476961476611260755/",
+      "source": "excite.co.jp",
+      "publishedAt": "2026-09-27T15:25:41.000Z",
+      "summary": "ダイカットステッカー付きグミ】 9月28日 発売 価格：194円 バンダイ ... GUの「 ちいかわ 」 コラボ グッズが可愛すぎ！“雪の日”テーマのおでかけ着 ...",
+      "category": "goods",
+      "tags": [
+        "映画",
+        "人魚の島"
+      ]
+    },
+    {
+      "id": "news-e495dbf6bc51",
+      "title": "「映画 ちいかわ 人魚の島のひみつ」のダイカットステッカー付きグミが本日 発売 。人魚の形をした ...",
+      "url": "https://news.yahoo.co.jp/articles/89a18e78062882c439c6145593b0039c58e30f48",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-09-27T15:22:26.000Z",
+      "summary": "バンダイは、「映画 ちいかわ ダイカットステッカー付きグミ」を9月28日に 発売 する。価格は194円。 本商品は、「映画 ちいかわ 人魚の島のひみつ」の ...",
+      "category": "goods",
+      "tags": [
+        "映画",
+        "人魚の島"
+      ]
+    },
     {
       "id": "news-c6ffe880b411",
       "title": "【数量限定】オキシッ！《 ちいかわ 》パッケージの『オキシクリーン1500g』が10/2 発売 。これで ...",
