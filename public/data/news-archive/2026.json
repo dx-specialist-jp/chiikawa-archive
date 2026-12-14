@@ -1,7 +1,172 @@
 {
   "year": "2026",
-  "totalArticles": 4193,
+  "totalArticles": 4208,
   "articles": [
+    {
+      "id": "news-c1bfb71e97ab",
+      "title": "中国、 ちいかわ 人気加速 特別展開催、グッズ店続々 - サンスポ",
+      "url": "https://www.sanspo.com/article/20261002-Q7PVDYRU3NNJXAEKXL6FBCMYWI/",
+      "source": "sanspo.com",
+      "publishedAt": "2026-10-02T18:34:57.000Z",
+      "summary": "中国で日本のキャラクター「 ちいかわ 」の人気が加速している。日中関係が悪化した昨年11月以降も各地でグッズショップが続々とオープン。",
+      "category": "event",
+      "tags": []
+    },
+    {
+      "id": "news-5649b8fdc2a8",
+      "title": "今年も黒猫に変身！ 【 ちいかわ ベーカリー】「ハロウィーン仕様の限定パン」が10/2より登場 ...",
+      "url": "https://news.yahoo.co.jp/articles/d320cf29334a0b56ec53e9aedaf4462daa16499e",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-10-02T18:17:09.000Z",
+      "summary": "こちらはパンよりひと足早く、9月11日から 発売 されています。 「黒猫 ... 【 ちいかわ 】 コラボ 第2弾「エコバッグセット」が8/1より東京駅や羽田空港で ...",
+      "category": "goods",
+      "tags": [
+        "パン",
+        "限定"
+      ]
+    },
+    {
+      "id": "news-73ec69b10c79",
+      "title": "ちいかわ ベーカリー mini 2026年冬 大丸東京にオープン決定! - コラボ カフェ",
+      "url": "https://collabo-cafe.com/events/collabo/chiikawa-news-bakery-mini-daimaru-tokyo-2026/",
+      "source": "collabo-cafe.com",
+      "publishedAt": "2026-10-02T17:19:02.000Z",
+      "summary": "コラボ カフェ · ポップアップストア · 原画展・展示会 · くじ / プライズ / ガチャ · 店舗系 コラボ · テーマパーク・遊園地 · アニメ・漫画の 期間限定イベント ...",
+      "category": "collab",
+      "tags": [
+        "パン"
+      ]
+    },
+    {
+      "id": "news-e717951898c8",
+      "title": "さんふらわあからこんばんは。目指すは九州！鹿児島！ 〜 ちいかわ に囲まれながら船旅〜 - YouTube",
+      "url": "https://youtu.be/dNY2bBOkOTM?si=SiEhmA1GFsf0dxE-",
+      "source": "youtu.be",
+      "publishedAt": "2026-10-02T17:04:09.000Z",
+      "summary": "イベント ... Go to channel KYOの ちいかわ 【 ちいかわ 最新最速情報まとめ】chiikawa ...",
+      "category": "other",
+      "tags": []
+    },
+    {
+      "id": "news-2200dddad2f0",
+      "title": "ちいかわ 医療スクラブ、 発売 当日に爆速完売！ 転売価格7万8000円に「作業着っすよ」と医師ら ...",
+      "url": "https://lasisa.net/photo/162738",
+      "source": "lasisa.net",
+      "publishedAt": "2026-10-02T15:32:16.000Z",
+      "summary": "メディカルアパレルブランド「クラシコ」が展開する人気キャラクター「 ちいかわ 」とのコラボレーション医療スクラブが、2026年10月1日（木）の 発売 当日に即 ...",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-39f600c508ac",
+      "title": "ちいかわ のキャラクター型えほん「だいすき ちいかわ シェイプブックミニ」の新作3冊が 発売 ！",
+      "url": "https://getnews.jp/archives/3746578",
+      "source": "getnews.jp",
+      "publishedAt": "2026-10-02T15:07:33.000Z",
+      "summary": "今回 発売 となった新作は、「 ちいかわ 」「ハチワレ」「うさぎ」の３ ... TVと雑誌が コラボ ! 雑誌の面白さを発見できるWEBマガジン自分が欲しい情報を ...",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-0c86d6e45999",
+      "title": "中国で「 ちいかわ 」人気が加速…日中関係の悪化後もグッズ店開業続いていた - ライブドアニュース",
+      "url": "https://news.livedoor.com/topics/detail/32471151/",
+      "source": "news.livedoor.com",
+      "publishedAt": "2026-10-02T15:01:36.000Z",
+      "summary": "大阪 ... 解散 コラボ 企画が終了かNEW · 溝口勇児氏 相次ぐ不祥事に苦笑NEW · 菊池風 ...",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-ba06b5039ec2",
+      "title": "ちいかわ が韓国の音楽番組で歓声浴びる、ハチワレ・うさぎ・セイレーンとリレーダンスも披露",
+      "url": "https://natalie.mu/music/news/691986",
+      "source": "natalie.mu",
+      "publishedAt": "2026-10-02T15:01:09.000Z",
+      "summary": "GREEN APPLEとジェラピケが初 コラボ . 10月2日 ... 佐々木亮介、誕生日の本日アコースティックアルバム 発売 その名も「空飛ぶベッドで迎えにいくから」.",
+      "category": "other",
+      "tags": [
+        "ハチワレ",
+        "うさぎ",
+        "セイレーン"
+      ]
+    },
+    {
+      "id": "news-920f0fcae084",
+      "title": "中国、 ちいかわ 人気加速 特別展開催、グッズ店続々 - 東京新聞",
+      "url": "https://www.tokyo-np.co.jp/article/519178",
+      "source": "tokyo-np.co.jp",
+      "publishedAt": "2026-10-02T14:43:14.000Z",
+      "summary": "ちいかわ 特別展の会場 ... 東京発の「体験型街歩き」 イベント 。ゲーム感覚で街を観光しよう ...",
+      "category": "event",
+      "tags": []
+    },
+    {
+      "id": "news-df67253ad051",
+      "title": "「 ちいかわ 」ラッコがスウェット姿に!? ハチワレたちは肉まんもぐもぐ 新作マスコット登場",
+      "url": "https://cho-animedia.jp/article/2026/10/02/63604.html",
+      "source": "cho-animedia.jp",
+      "publishedAt": "2026-10-02T14:37:42.000Z",
+      "summary": "さらに、「 ちいかわ 寿司」シリーズの 新商品 も 発売 。 ちいかわらんど 、 ちいかわマーケット ほかにて順次展開される。 ちいかわ 寿司シリーズ ちいかわ 寿司 ...",
+      "category": "goods",
+      "tags": [
+        "ハチワレ",
+        "Tシャツ",
+        "ぬいぐるみ"
+      ]
+    },
+    {
+      "id": "news-e52dd636a404",
+      "title": "「 ちいかわ 」“まじかる ちいかわ ”のさすまたステッキがラムネに!? ルームソックスや卓上 ...",
+      "url": "https://animeanime.jp/article/2026/10/02/103444.html",
+      "source": "animeanime.jp",
+      "publishedAt": "2026-10-02T14:35:13.000Z",
+      "summary": "『 ちいかわ 』 新商品 の「まじかる ちいかわ さすまたステッキラムネケース」と ... ちいかわらんど や ちいかわマーケット ほかにて 発売 中。「 ちいかわ 2027 ...",
+      "category": "other",
+      "tags": []
+    },
+    {
+      "id": "news-d2e7916db352",
+      "title": "『 ちいかわ 』デザインのカップスープ登場。付属シールではうさぎが大暴れ「草むしりの目的が ...",
+      "url": "https://topics.smt.docomo.ne.jp/article/buzzfeed/trend/buzzfeed-8119307?page=2",
+      "source": "topics.smt.docomo.ne.jp",
+      "publishedAt": "2026-10-02T14:29:33.000Z",
+      "summary": "などの声が寄せられました。 コラボ でも設定に忠実？ 『 ちいかわ 』キャラクター. イラストレーターのナガノさんによるマンガと、それを原作としたアニメ『 ちい ...",
+      "category": "goods",
+      "tags": [
+        "うさぎ"
+      ]
+    },
+    {
+      "id": "news-d99b60bb8322",
+      "title": "親子で楽しくひらがなをおぼえる「 ちいかわ 」のあいうえお絵本『 ちいかわ あいうえお』本日 発売 ！",
+      "url": "https://prtimes.jp/main/html/rd/p/000020179.000007006.html",
+      "source": "prtimes.jp",
+      "publishedAt": "2026-10-02T14:02:20.000Z",
+      "summary": "親子で楽しくひらがなをおぼえる「 ちいかわ 」のあいうえお絵本『 ちいかわ あいうえお』本日 発売 ！ ... イベント 記者会見の情報など様々な特記情報を閲覧 ...",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-5dd8901ae525",
+      "title": "親子で楽しくひらがなをおぼえる「 ちいかわ 」のあいうえお絵本『 ちいかわ あいうえお』本日 発売 ！",
+      "url": "https://www.jiji.com/jc/article?k=000020179.000007006&g=prt",
+      "source": "jiji.com",
+      "publishedAt": "2026-10-02T13:43:11.000Z",
+      "summary": "写真 ... 親子で楽しくひらがなをおぼえる「 ちいかわ 」のあいうえお絵本『 ちいかわ あいうえお』本日 発売 ！",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-1712a031fde9",
+      "title": "親子で楽しくひらがなをおぼえる「 ちいかわ 」のあいうえお絵本『 ちいかわ あいうえお』本日 発売 ！",
+      "url": "https://www.sankei.com/pressrelease/prtimes/EA2NUAG4P5LS7K4ABGQLTRCLME/",
+      "source": "sankei.com",
+      "publishedAt": "2026-10-02T13:42:57.000Z",
+      "summary": "ちいかわ 」のあいうえお絵本『 ちいかわ あいうえお』本日 発売 ！ ... イベント",
+      "category": "goods",
+      "tags": []
+    },
     {
       "id": "news-fee95d8321c4",
       "title": "ちいかわ と一緒にひらがなを覚えよう 書き順付きの絵本『 ちいかわ あいうえお』 発売",
