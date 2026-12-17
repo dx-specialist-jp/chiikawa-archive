@@ -1,7 +1,103 @@
 {
   "year": "2026",
-  "totalArticles": 4275,
+  "totalArticles": 4283,
   "articles": [
+    {
+      "id": "news-a08da4ac1270",
+      "title": "「 ちいかわ 」だし割りでハァーッ…くりまんじゅうの日本酒セット 寒い日のおともに - ナタリー",
+      "url": "https://natalie.mu/comic/news/692379",
+      "source": "natalie.mu",
+      "publishedAt": "2026-10-05T03:16:49.000Z",
+      "summary": "価格は税込4400円。同商品は11月10日に 発売 される。 「 ちい ...",
+      "category": "other",
+      "tags": [
+        "くりまんじゅう"
+      ]
+    },
+    {
+      "id": "news-b25393d9e2e7",
+      "title": "「 ちいかわ 」くりまんじゅうの「だし割りセット」が11月10日 発売 ！特別デザインの日本酒や専用 ...",
+      "url": "https://article.auone.jp/568b5753-872c-418a-99ab-44cd89fc79ec",
+      "source": "article.auone.jp",
+      "publishedAt": "2026-10-05T02:41:55.000Z",
+      "summary": "ちいかわ 」くりまんじゅうの「だし割りセット」が11月10日 発売 ！特別 ... GUの「 ちいかわ 」 コラボ グッズがむちゃかわ！“雪の日”テーマのおでかけ着 ...",
+      "category": "goods",
+      "tags": [
+        "くりまんじゅう"
+      ]
+    },
+    {
+      "id": "news-7de0fad054e2",
+      "title": "「 ちいかわ 」くりまんじゅうの「だし割りセット」が11月10日 発売 ！特別デザインの日本酒や専用 ...",
+      "url": "https://news.yahoo.co.jp/articles/7929b195d3e8a2355e25298eb07c1d52375ab43b",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-10-05T02:41:22.000Z",
+      "summary": "ちいかわ 日本酒とお出汁のだし割りセット」を11月10日に 発売 ... GUの「 ちいかわ 」 コラボ グッズがむちゃかわ！“雪の日”テーマのおでかけ着 ...",
+      "category": "goods",
+      "tags": [
+        "くりまんじゅう"
+      ]
+    },
+    {
+      "id": "news-ae1aadd08b0e",
+      "title": "「 ちいかわ 」くりまんじゅうの「だし割りセット」が11月10日 発売 ！特別デザインの日本酒や専用 ...",
+      "url": "https://news.infoseek.co.jp/article/inside_188744/",
+      "source": "news.infoseek.co.jp",
+      "publishedAt": "2026-10-05T02:34:33.000Z",
+      "summary": "ちいかわ 日本酒とお出汁のだし割りセット」を11月10日に 発売 ... GUの「 ちいかわ 」 コラボ グッズがむちゃかわ！“雪の日”テーマのおでかけ着 ...",
+      "category": "goods",
+      "tags": [
+        "くりまんじゅう"
+      ]
+    },
+    {
+      "id": "news-fc44a683a550",
+      "title": "玉乃光酒造から、 ちいかわ の「くりまんじゅう」が嗜んでいた“だし割り”をお家で楽しめるセットが ...",
+      "url": "https://www.jiji.com/jc/article?k=000000020.000096911&g=prt",
+      "source": "jiji.com",
+      "publishedAt": "2026-10-05T02:10:50.000Z",
+      "summary": "発売 します。 本商品は、お酒好きのキャラクターとして親しまれている ... 漫画やアニメをはじめ、グッズ、 コラボ カフェ、企業 コラボ など幅広く展開。",
+      "category": "other",
+      "tags": [
+        "くりまんじゅう"
+      ]
+    },
+    {
+      "id": "news-856507e106bf",
+      "title": "「 ちいかわ 」新作カップスープ、特典の「うさぎ」シールも話題に！「躍動感サイコー」とファン ...",
+      "url": "https://news.yahoo.co.jp/articles/c0d6272feb3e807430bcf3123820267dd0fa306f/images/000",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-10-05T01:15:43.000Z",
+      "summary": "「 期間限定 アニメ ちいかわ きのこのポタージュ」「 期間限定 アニメ ちいかわ ほうれんそうのポタージュ」",
+      "category": "other",
+      "tags": [
+        "うさぎ"
+      ]
+    },
+    {
+      "id": "news-669f8e7038ac",
+      "title": "玉乃光酒造から、 ちいかわ の「くりまんじゅう」が嗜んでいた“だし割り”をお家で楽しめるセットが ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000020.000096911.html",
+      "source": "prtimes.jp",
+      "publishedAt": "2026-10-05T01:04:21.000Z",
+      "summary": "メディアユーザー登録を行うと、企業担当者の連絡先や、 イベント 記者会見の ... 『オクトパストラベラー0』 発売 記念 コラボ 日本酒、404 Not Foundにて展開.",
+      "category": "other",
+      "tags": [
+        "くりまんじゅう"
+      ]
+    },
+    {
+      "id": "news-558037131ad0",
+      "title": "ラルクの新曲ジャケットも、興収100億円の ちいかわ 映画も――「AIかどうか」を証明させられた1 ...",
+      "url": "https://hashout.jp/ai/11928/",
+      "source": "hashout.jp",
+      "publishedAt": "2026-10-05T01:03:02.000Z",
+      "summary": "9月10日に配信されたゲーム会社レベルファイブの新作発表 イベント ... 海のごちそうレストラン、10月22日 発売 ――カイロソフト×ワンピースの異色 コラボ にキャラ400人 ...",
+      "category": "anime",
+      "tags": [
+        "映画"
+      ]
+    },
     {
       "id": "news-0dc643d8a518",
       "title": "「 ちいかわ 」新作カップスープ、特典の「うさぎ」シールも話題に！「躍動感サイコー」とファン ...",
