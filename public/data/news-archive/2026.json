@@ -1,7 +1,41 @@
 {
   "year": "2026",
-  "totalArticles": 4349,
+  "totalArticles": 4352,
   "articles": [
+    {
+      "id": "news-acac921f5cc0",
+      "title": "「 ちいかわ で、お孫さんとの会話が弾むかも」京都府城陽市の市民講座で「漫画」を学ぶ",
+      "url": "https://www.kyoto-np.co.jp/articles/-/1803854",
+      "source": "kyoto-np.co.jp",
+      "publishedAt": "2026-10-07T07:08:05.000Z",
+      "summary": "イベント · 京都のお隣 ... 新店・ 新商品 · 速報 · 人事異動ポータル · 特集 · プレミアムコンテンツ · 京都 ...",
+      "category": "manga",
+      "tags": [
+        "漫画"
+      ]
+    },
+    {
+      "id": "news-8b2f1d24bd98",
+      "title": "映画『 ちいかわ 』特典年内に一部リバイバル配布決定 意味深な新ビジュアル解禁 - 山陽新聞",
+      "url": "https://www.sanyonews.jp/article/2001001?rct=movie_animation",
+      "source": "sanyonews.jp",
+      "publishedAt": "2026-10-07T06:54:22.000Z",
+      "summary": "イベント . 映画『 ちいかわ 』特典年内に一部リバイバル配布決定 意味深な新 ... 静かな夜空に浮かぶ星々と温かな炎の光に包まれたこの島で、 ちいかわ たちは一体 ...",
+      "category": "anime",
+      "tags": [
+        "映画"
+      ]
+    },
+    {
+      "id": "news-b8daa65c7a41",
+      "title": "77歳・糸井重里『 ちいかわ 』最新イラスト描きネット衝撃 同じ顔を繰り返し「眉が」",
+      "url": "https://www.oricon.co.jp/news/2484919/photo/3/",
+      "source": "oricon.co.jp",
+      "publishedAt": "2026-10-07T06:42:33.000Z",
+      "summary": "糸井重里『 ちいかわ ... イベント 企画にも挑戦. 銀座deフットサル LICOPA鶴見スタジアム. 月給25万円 ...",
+      "category": "other",
+      "tags": []
+    },
     {
       "id": "news-09b6ca80f614",
       "title": "「映画 ちいかわ 」入場者特典第6弾発表＆リバイバル配布も決定 ヒトハとフタバが描かれた第2弾 ...",

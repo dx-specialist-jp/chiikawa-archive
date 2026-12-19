@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T19:37:36.168Z",
+  "lastUpdated": "2026-12-19T22:52:02.461Z",
   "totalArticles": 2000,
   "articles": [
     {
@@ -50,6 +50,16 @@
       "publishedAt": "2026-12-19T10:51:38.000Z",
       "summary": "しまむら ちいかわコラボ の敷きパッド(100×205cm)が入るマットレスを教えてください。今使ってるやつでは分厚くてハマりませんでした…。ベットなので薄すぎる ...",
       "category": "collab",
+      "tags": []
+    },
+    {
+      "id": "news-bb6468d09ae6",
+      "title": "「 ちいかわ CUCASE２」全10種｜297円・2024年11月18日 発売 - オンガチャニュース",
+      "url": "https://media.on-gacha.com/chiikawa-cucase-2/",
+      "source": "media.on-gacha.com",
+      "publishedAt": "2026-12-19T10:49:36.000Z",
+      "summary": "ポケモン ... ちいかわ クリニック リール付きキーケース（ナースなみんな） 12月11日11時 発売 、ナースの ちいかわ",
+      "category": "goods",
       "tags": []
     },
     {
@@ -105,6 +115,28 @@
       "tags": [
         "映画"
       ]
+    },
+    {
+      "id": "news-45c072bdd4c5",
+      "title": "ちいかわ の漫画情報・キャラクター・登場人物・最新情報一覧 - Page 21 of 21 - にじめん",
+      "url": "https://nijimen.kusuguru.co.jp/tags/chiikawa/page/21",
+      "source": "nijimen.kusuguru.co.jp",
+      "publishedAt": "2026-12-19T06:33:07.000Z",
+      "summary": "「 ちいかわ ×パルコ」カフェやショップで大型 コラボ …ってコト！？労働“草むしり”体験も！ イベント . カフェ. ニュース.",
+      "category": "manga",
+      "tags": [
+        "漫画"
+      ]
+    },
+    {
+      "id": "news-0684c76d363f",
+      "title": "ちいかわ クリニック アパレルグッズ",
+      "url": "https://chiikawamarket.jp/collections/chiikawaclinic-apparelgoods1211",
+      "source": "chiikawamarket.jp",
+      "publishedAt": "2026-12-19T06:28:31.000Z",
+      "summary": "コレクション: ちいかわ クリニック アパレルグッズ. 並び替え: オススメ, 関連性が最も高い, ベストセラー, アルファベット順, A-Z, アルファベット順, Z-A ...",
+      "category": "goods",
+      "tags": []
     },
     {
       "id": "news-cfb8737e2e13",
@@ -21965,40 +21997,6 @@
         "映画",
         "人魚の島"
       ]
-    },
-    {
-      "id": "news-acac921f5cc0",
-      "title": "「 ちいかわ で、お孫さんとの会話が弾むかも」京都府城陽市の市民講座で「漫画」を学ぶ",
-      "url": "https://www.kyoto-np.co.jp/articles/-/1803854",
-      "source": "kyoto-np.co.jp",
-      "publishedAt": "2026-10-07T07:08:05.000Z",
-      "summary": "イベント · 京都のお隣 ... 新店・ 新商品 · 速報 · 人事異動ポータル · 特集 · プレミアムコンテンツ · 京都 ...",
-      "category": "manga",
-      "tags": [
-        "漫画"
-      ]
-    },
-    {
-      "id": "news-8b2f1d24bd98",
-      "title": "映画『 ちいかわ 』特典年内に一部リバイバル配布決定 意味深な新ビジュアル解禁 - 山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2001001?rct=movie_animation",
-      "source": "sanyonews.jp",
-      "publishedAt": "2026-10-07T06:54:22.000Z",
-      "summary": "イベント . 映画『 ちいかわ 』特典年内に一部リバイバル配布決定 意味深な新 ... 静かな夜空に浮かぶ星々と温かな炎の光に包まれたこの島で、 ちいかわ たちは一体 ...",
-      "category": "anime",
-      "tags": [
-        "映画"
-      ]
-    },
-    {
-      "id": "news-b8daa65c7a41",
-      "title": "77歳・糸井重里『 ちいかわ 』最新イラスト描きネット衝撃 同じ顔を繰り返し「眉が」",
-      "url": "https://www.oricon.co.jp/news/2484919/photo/3/",
-      "source": "oricon.co.jp",
-      "publishedAt": "2026-10-07T06:42:33.000Z",
-      "summary": "糸井重里『 ちいかわ ... イベント 企画にも挑戦. 銀座deフットサル LICOPA鶴見スタジアム. 月給25万円 ...",
-      "category": "other",
-      "tags": []
     }
   ]
 }
