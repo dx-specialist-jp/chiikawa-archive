@@ -1,7 +1,49 @@
 {
   "year": "2026",
-  "totalArticles": 4322,
+  "totalArticles": 4326,
   "articles": [
+    {
+      "id": "news-0bc4f71bf7ac",
+      "title": "「ハ～ッ……」たまらん！ 【 ちいかわ 】くりまんじゅう愛飲の「だし割りセット」が玉乃光酒造で ...",
+      "url": "https://www.asahi.com/and/w/article/16943205/31410898",
+      "source": "asahi.com",
+      "publishedAt": "2026-10-06T12:57:31.000Z",
+      "summary": "コラボ が10/7 発売 。限定ショッパーの特典も. 1/4. ちいかわ 日本酒とお出汁のだし割りセット」 ちいかわ 日本酒とお出汁のだし割りセット",
+      "category": "other",
+      "tags": [
+        "くりまんじゅう"
+      ]
+    },
+    {
+      "id": "news-1c356123f2bd",
+      "title": "ちいかわ もこもこポーチ プライズ 10月16日より順次登場! - コラボ カフェ",
+      "url": "https://collabo-cafe.com/events/collabo/chiikawa-mokomoko-pouch-prize-2026/",
+      "source": "collabo-cafe.com",
+      "publishedAt": "2026-10-06T11:39:45.000Z",
+      "summary": "コミック ... anemoi 美麗ビジュアルを使用したミニアクスタなど 新商品 発売 ! マシュマロ ...",
+      "category": "collab",
+      "tags": []
+    },
+    {
+      "id": "news-239bfa5f7a5b",
+      "title": "お正月にピッタリな「 ちいかわ 」ポチ袋が10月下旬 発売 ！袴姿で新年をお祝い - インサイド",
+      "url": "https://www.inside-games.jp/article/2026/10/06/188816.html",
+      "source": "inside-games.jp",
+      "publishedAt": "2026-10-06T10:43:24.000Z",
+      "summary": "シール付ポチ袋 アソート：330円（税込）. サンスター文具の「 ちいかわ 」グッズは、 ちいかわらんど 、 ちいかわマーケット 、文具店、ファンシーショップ ...",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-75381c29098b",
+      "title": "「 ちいかわ ×ANA」 コラボ が10月19日就航！「 ちいかわ ジェット」がいよいよ空へ - インサイド",
+      "url": "https://www.inside-games.jp/article/img/2026/10/06/188837/1790456.html",
+      "source": "inside-games.jp",
+      "publishedAt": "2026-10-06T10:39:53.000Z",
+      "summary": "「 ちいかわ ×ANA」 コラボ が10月19日就航！「 ちいかわ ジェット」がいよいよ空 ... ドンキで「スヌーピー」グッズが ...",
+      "category": "collab",
+      "tags": []
+    },
     {
       "id": "news-e09abf92b2c7",
       "title": "ちいかわ 10月の新作ニュース 初回分完売！くりまんじゅう先輩の「だし割り」セットも",
