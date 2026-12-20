@@ -1,7 +1,27 @@
 {
   "year": "2026",
-  "totalArticles": 4369,
+  "totalArticles": 4371,
   "articles": [
+    {
+      "id": "news-74e6e4d2be75",
+      "title": "「一番くじ ちいかわ ～みんなで遊園地～」が2027年4月に 発売 決定 - コンビニ チェッカー",
+      "url": "https://convenicheck.com/newitem/138000/",
+      "source": "convenicheck.com",
+      "publishedAt": "2026-10-07T13:12:58.000Z",
+      "summary": "『 ちいかわ 』(なんか小さくてかわいいやつ)の新作一番くじが 発売 決定、「一番くじ ちいかわ ～みんなで遊園地～」が2027年4月に 発売 ... 新商品 ...",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-a2c7ad18fa4a",
+      "title": "『 ちいかわ 』の一番くじが2027年4月より 発売 決定",
+      "url": "https://news.denfaminicogamer.jp/news/2610072z",
+      "source": "news.denfaminicogamer.jp",
+      "publishedAt": "2026-10-07T13:05:31.000Z",
+      "summary": "BANDAI SPIRITSは「一番くじ ちいかわ ～みんなで遊園地～」を発表した。 発売 日は2027年4月予定とされている。価格は1回795円（税込）。",
+      "category": "goods",
+      "tags": []
+    },
     {
       "id": "news-e6ec28f22d59",
       "title": "しまむらパークで「 ちいかわ 」グッズが本日10月7日12時より販売！卓上・壁掛けなど選べる ...",
