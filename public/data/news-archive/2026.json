@@ -1,7 +1,89 @@
 {
   "year": "2026",
-  "totalArticles": 4362,
+  "totalArticles": 4369,
   "articles": [
+    {
+      "id": "news-e6ec28f22d59",
+      "title": "しまむらパークで「 ちいかわ 」グッズが本日10月7日12時より販売！卓上・壁掛けなど選べる ...",
+      "url": "https://www.inside-games.jp/article/2026/10/07/188866.html",
+      "source": "inside-games.jp",
+      "publishedAt": "2026-10-07T13:01:21.000Z",
+      "summary": "しまむら×『ドラクエ ... しまむら×『ドラクエ』 コラボ 、いよいよ10月7日から ...",
+      "category": "collab",
+      "tags": []
+    },
+    {
+      "id": "news-cc594d12b339",
+      "title": "ロンドンの百貨店Selfridgesでの「 ちいかわ 」ポップアップ／画像は公式Xより - KAI-YOU.net",
+      "url": "https://kai-you.net/article/96772/images/1",
+      "source": "kai-you.net",
+      "publishedAt": "2026-10-07T12:51:06.000Z",
+      "summary": "えッ えッ ちい ... 『 ちい ...",
+      "category": "event",
+      "tags": [
+        "ポップアップ"
+      ]
+    },
+    {
+      "id": "news-b9031f85e404",
+      "title": "映画『 ちいかわ 』特典年内に一部リバイバル配布決定 意味深な新ビジュアル解禁 - 山形新聞",
+      "url": "https://www.yamagata-np.jp/oricon/print.php?id=2484966",
+      "source": "yamagata-np.jp",
+      "publishedAt": "2026-10-07T12:20:05.000Z",
+      "summary": "発売 の最新アルバム『AMENITY』の全貌 アルバム恒例のユニット楽曲も新たな ... イベント 情報 県内の イベント 情報を掲載しています",
+      "category": "anime",
+      "tags": [
+        "映画"
+      ]
+    },
+    {
+      "id": "news-bdb2dcd90f26",
+      "title": "『一番くじ ちいかわ ～みんなで遊園地～』が2027年4月 発売 決定。遊園地を全力 ... - 電撃オンライン",
+      "url": "https://dengekionline.com/article/202610/90328",
+      "source": "dengekionline.com",
+      "publishedAt": "2026-10-07T11:36:26.000Z",
+      "summary": "『一番くじ ちいかわ ～みんなで遊園地～』 発売 決定！【2027年4月より ... 『FINAL FANTASY XI』との コラボイベント をはじめ、最新情報や企画記事を ...",
+      "category": "goods",
+      "tags": []
+    },
+    {
+      "id": "news-0c560c22f4ea",
+      "title": "『 ちいかわ 』くりまんじゅうって一体何者？ かわいい見た目に反した「超渋い魅力」に迫る",
+      "url": "https://futaman.futabanet.jp/articles/-/132488?utm_source=yahoo&utm_medium=referral&utm_campaign=photolink&page=2",
+      "source": "futaman.futabanet.jp",
+      "publishedAt": "2026-10-07T11:13:56.000Z",
+      "summary": "『 ちいかわ 』の破天荒キャラ「うさぎ」、キラリと光る「実はガチ有能」エピソード 『 ちいかわ 』映画 コラボ カフェが開催決定! 原作好きなら分かる“攻めすぎ ...",
+      "category": "other",
+      "tags": [
+        "くりまんじゅう"
+      ]
+    },
+    {
+      "id": "news-d3121502291d",
+      "title": "ちいかわ 、ロンドンの百貨店でポップアップ開催 世界進出が止まらないってコト!? - KAI-YOU.net",
+      "url": "https://kai-you.net/article/96772",
+      "source": "kai-you.net",
+      "publishedAt": "2026-10-07T09:46:49.000Z",
+      "summary": "えッ えッ ちいかわ の「出汁割り」が 発売 されるよ ... 重要性の高いニュース記事に加え、クリエイターへのインタビューや発表会、展覧会などの イベント ...",
+      "category": "event",
+      "tags": [
+        "ポップアップ"
+      ]
+    },
+    {
+      "id": "news-fd41a27d2d82",
+      "title": "『映画 ちいかわ 人魚の島のひみつ』第2弾メインビジュアル解禁 - アニメイトタイムズ",
+      "url": "https://www.animatetimes.com/news/details.php?id=1791350547",
+      "source": "animatetimes.com",
+      "publishedAt": "2026-10-07T09:36:45.000Z",
+      "summary": "（金）より公開中の『映画 ちいかわ 人魚 ... スイプリ＆まほプリの 新商品 10/10 発売 、アニメイトでフェア開催. 2026-10-07 ...",
+      "category": "anime",
+      "tags": [
+        "映画",
+        "アニメ",
+        "人魚の島"
+      ]
+    },
     {
       "id": "news-98324fc73e2b",
       "title": "「映画 ちいかわ 」入場者特典第6弾発表＆リバイバル配布も決定 ヒトハと ... - アニメ！アニメ！",
