@@ -1,7 +1,20 @@
 {
   "year": "2026",
-  "totalArticles": 4352,
+  "totalArticles": 4353,
   "articles": [
+    {
+      "id": "news-8c10e14deff1",
+      "title": "映画『 ちいかわ 人魚の島のひみつ』入場特典のリバイバル配布が決定。プルバックカー“ごきげん ...",
+      "url": "https://www.famitsu.com/article/202610/90293",
+      "source": "famitsu.com",
+      "publishedAt": "2026-10-07T07:23:50.000Z",
+      "summary": "映画『 ちいかわ 人魚の島のひみつ』入場特典のリバイバル配布が ... 3. 【DbD】『ニーア オートマタ』 コラボ はエミールが凶悪すぎる。2B（フェンミン）、A2（木村 ...",
+      "category": "anime",
+      "tags": [
+        "映画",
+        "人魚の島"
+      ]
+    },
     {
       "id": "news-acac921f5cc0",
       "title": "「 ちいかわ で、お孫さんとの会話が弾むかも」京都府城陽市の市民講座で「漫画」を学ぶ",
