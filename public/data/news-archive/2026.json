@@ -1,7 +1,75 @@
 {
   "year": "2026",
-  "totalArticles": 4371,
+  "totalArticles": 4377,
   "articles": [
+    {
+      "id": "news-091a7d7b1838",
+      "title": "『 ちいかわ 』くりまんじゅうって一体何者？ かわいい見た目に反した「超渋い魅力」に迫る",
+      "url": "https://futaman.futabanet.jp/articles/-/132488?page=2",
+      "source": "futaman.futabanet.jp",
+      "publishedAt": "2026-10-07T15:50:39.000Z",
+      "summary": "ナガノ氏による漫画を原作とするアニメーション映画『映画 ちいかわ ... 「スシロー」×『ポムポムプリン』初 コラボ !「スシローでポムロー」開催 ...",
+      "category": "other",
+      "tags": [
+        "くりまんじゅう"
+      ]
+    },
+    {
+      "id": "news-4788279e8fcd",
+      "title": "「 ちいかわ 」と『トイ・ストーリー5』が同時開催！米子天満屋の2大POP UP STORE！！10月12 ...",
+      "url": "https://tottorimagazine.com/sichouson/yonagoshi/chiikawatoystory26/",
+      "source": "tottorimagazine.com",
+      "publishedAt": "2026-10-07T14:40:36.000Z",
+      "summary": "ちいかわ 」の 期間限定 ショップ「 ちいかわ POP UP STORE ... イベント です。 この ...",
+      "category": "event",
+      "tags": [
+        "ポップアップ"
+      ]
+    },
+    {
+      "id": "news-e124b06bb2bf",
+      "title": "「 ちいかわ 」くりまんじゅうシリーズが10月9日 発売 ！お酒を飲んだり禁酒になったりなアパレル ...",
+      "url": "https://article.auone.jp/67c4aa47-b5fb-4342-a57d-fd23c4373552",
+      "source": "article.auone.jp",
+      "publishedAt": "2026-10-07T14:13:31.000Z",
+      "summary": "トーキングは、「 ちいかわ くりまんじゅうシリーズ」アイテムを10月9日12時より 発売 します。 ◇お酒を飲んだり、禁酒になったりな「くりまんじゅう」 ...",
+      "category": "goods",
+      "tags": [
+        "くりまんじゅう"
+      ]
+    },
+    {
+      "id": "news-266df93c7240",
+      "title": "「 ちいかわ 」くりまんじゅうシリーズが10月9日 発売 ！お酒を飲んだり禁酒になったりなアパレル ...",
+      "url": "https://www.inside-games.jp/article/img/2026/10/07/188886/1791053.html",
+      "source": "inside-games.jp",
+      "publishedAt": "2026-10-07T14:11:35.000Z",
+      "summary": "しまむら×『ドラクエ』 コラボ グッズの全ラインナップ公開！ 「まどマギ〈ワルプルギスの廻天〉」一番くじが 発売 決定！ 「 ちいかわ 」漫画 ...",
+      "category": "goods",
+      "tags": [
+        "くりまんじゅう"
+      ]
+    },
+    {
+      "id": "news-e9193d9ec745",
+      "title": "しまむらパークで「 ちいかわ 」グッズが本日10月7日12時より販売！卓上・壁掛けなど選べる ...",
+      "url": "https://article.auone.jp/ac7880ea-7d1e-4ff7-85be-269760b8d6d7",
+      "source": "article.auone.jp",
+      "publishedAt": "2026-10-07T13:27:32.000Z",
+      "summary": "ちいかわ /ハチワレも再登場 「 ちいかわ ×ANA」 コラボ が10月19日就航！「 ちいかわ ジェット」がいよいよ空へ、グッズやキャンペーンも展開",
+      "category": "collab",
+      "tags": []
+    },
+    {
+      "id": "news-e2b62b8a8196",
+      "title": "ちいかわ 一番くじ みんなで遊園地 2027年4月 発売 決定! - コラボ カフェ",
+      "url": "https://collabo-cafe.com/events/collabo/chiikawa-kuji-ichiban-kuji-yuenchi-2027/",
+      "source": "collabo-cafe.com",
+      "publishedAt": "2026-10-07T13:26:49.000Z",
+      "summary": "ムック本 ... anemoi 美麗ビジュアルを使用したミニアクスタなど 新商品 発売 ! グッズ ...",
+      "category": "collab",
+      "tags": []
+    },
     {
       "id": "news-74e6e4d2be75",
       "title": "「一番くじ ちいかわ ～みんなで遊園地～」が2027年4月に 発売 決定 - コンビニ チェッカー",
