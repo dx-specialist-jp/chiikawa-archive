@@ -1,7 +1,79 @@
 {
   "year": "2026",
-  "totalArticles": 4433,
+  "totalArticles": 4439,
   "articles": [
+    {
+      "id": "news-780ca37ab07c",
+      "title": "アマゾン、 ちいかわ タブレット 4万1980円から - 週刊アスキー - ASCII.jp",
+      "url": "https://weekly.ascii.jp/elem/000/004/441/4441462/",
+      "source": "weekly.ascii.jp",
+      "publishedAt": "2026-10-09T15:25:15.000Z",
+      "summary": "Amazon キッズ タブレット ちいかわ エディション ... 同日から予約を受け付け、10月14日の 発売 を予定している。 両モデルは6歳 ...",
+      "category": "other",
+      "tags": []
+    },
+    {
+      "id": "news-5770cb176813",
+      "title": "しまむらパークで「 ちいかわ 」グッズが10月10日12時より販売！ソックス全8種やフィギュア",
+      "url": "https://www.inside-games.jp/article/img/2026/10/09/189023/1792300.html",
+      "source": "inside-games.jp",
+      "publishedAt": "2026-10-09T15:11:38.000Z",
+      "summary": "コラボ グッズの全ラインナップ公開!アパレルやカー用品など100種超え、受注 ... しまむら アベイルで「HUNTER×HUNTER」グッズが10月10日 発売 ...",
+      "category": "collab",
+      "tags": [
+        "フィギュア"
+      ]
+    },
+    {
+      "id": "news-e5e5698eefe2",
+      "title": "ちいかわ ＆ハチワレ＆うさぎが暗闇で浮かび上がる！「光るパジャマ」登場 - 推し楽",
+      "url": "https://fan.books.rakuten.co.jp/articles/htcoxw1o6vsr7z8jnoi70tfb",
+      "source": "fan.books.rakuten.co.jp",
+      "publishedAt": "2026-10-09T15:10:19.000Z",
+      "summary": "直筆サイン入りカードが当たる特別 イベント も. 0 山中柔太朗 ... ハンギョドンがあなたを見守る♡ セイコー コラボ “癒し”の腕時計、2000点限定 発売 .",
+      "category": "goods",
+      "tags": [
+        "ハチワレ",
+        "うさぎ"
+      ]
+    },
+    {
+      "id": "news-807c3e47a34a",
+      "title": "しまむらパークで「 ちいかわ 」グッズが10月10日12時より販売！ソックス全8種やフィギュア",
+      "url": "https://www.inside-games.jp/article/2026/10/09/189023.html",
+      "source": "inside-games.jp",
+      "publishedAt": "2026-10-09T14:39:31.000Z",
+      "summary": "ちいかわ 」くりまんじゅうシリーズが 発売 ！お酒を飲んだり禁酒になったりなアパレルが勢揃い 茶っプリン. ゲームライター 茶っプリン. 「ゲームの新情報を一番 ...",
+      "category": "collab",
+      "tags": [
+        "フィギュア"
+      ]
+    },
+    {
+      "id": "news-5c116f93c519",
+      "title": "「 ちいかわ 」くりまんじゅうの 新商品 が登場！ 光る提灯キーホルダーやおでん皿",
+      "url": "https://s.animeanime.jp/article/img/2026/10/09/103658/941248.html",
+      "source": "s.animeanime.jp",
+      "publishedAt": "2026-10-09T14:36:53.000Z",
+      "summary": "ちいかわ 』くりまんじゅう 新商品 3 ... CLOSE. ニュース. アニメ",
+      "category": "goods",
+      "tags": [
+        "くりまんじゅう"
+      ]
+    },
+    {
+      "id": "news-a08502753060",
+      "title": "ちいかわ ・ハチワレ・うさぎがレイクタウンに！10月12日、撮影会とARラリー開催 - やしおん",
+      "url": "https://yashion.jp/event/45274/",
+      "source": "yashion.jp",
+      "publishedAt": "2026-10-09T14:32:03.000Z",
+      "summary": "ちいかわ うさぎがレイクタウンに！10月12日、撮影会とAR ... イベント は天候などにより、中止や内容変更となる場合があります。 八潮市や ...",
+      "category": "event",
+      "tags": [
+        "ハチワレ",
+        "うさぎ"
+      ]
+    },
     {
       "id": "news-48adab86d6d3",
       "title": "「 ちいかわ ×東京ばな奈」ソラマチ出店！ 激かわトートバッグ＆スイーツを手に入れよう【10/14 ...",
