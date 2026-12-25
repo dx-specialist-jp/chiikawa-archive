@@ -1,7 +1,41 @@
 {
   "year": "2026",
-  "totalArticles": 4489,
+  "totalArticles": 4492,
   "articles": [
+    {
+      "id": "news-b3e69dfb9e20",
+      "title": "『映画 ちいかわ 』来場者特典めぐり映画館が異例の呼びかけ 反響相次ぐ「映画館も大変だな ...",
+      "url": "https://www.oricon.co.jp/news/2485864/full/",
+      "source": "oricon.co.jp",
+      "publishedAt": "2026-10-11T08:26:50.000Z",
+      "summary": "「 ちいかわ ベーカリー」きょうから 発売 の 新商品 にネットざわつく「さ、3人 ... 試写会、登壇 ...",
+      "category": "anime",
+      "tags": [
+        "映画"
+      ]
+    },
+    {
+      "id": "news-033dfd94a010",
+      "title": "『映画 ちいかわ 』来場者特典めぐり映画館が異例の呼びかけ 反響相次ぐ「映画館も大変だな ...",
+      "url": "https://373news.com/news/national/oricon/detail/2485864/",
+      "source": "373news.com",
+      "publishedAt": "2026-10-11T08:03:04.000Z",
+      "summary": "発売 メンバーには「これから送ろうと思っています」. 2026年10月11日 14:30 ... 鹿児島県内や県境で開催される イベント の最新情報を集めました。検索 ...",
+      "category": "anime",
+      "tags": [
+        "映画"
+      ]
+    },
+    {
+      "id": "news-a868a4b6e46d",
+      "title": "【 ちいかわ 】プラキット『ちいプラ』3種セットが予約受付中。3体そろえれば - 電撃オンライン",
+      "url": "http://news.dengeki.com/article/202610/90681",
+      "source": "news.dengeki.com",
+      "publishedAt": "2026-10-11T07:55:05.000Z",
+      "summary": "ナガノ先生の人気作『 ちいかわ なんか小さくてかわいいやつ』のプラキット『ちいプラ』が 発売 決定！ ... 『FINAL FANTASY XI』との コラボイベント をはじめ、最新 ...",
+      "category": "other",
+      "tags": []
+    },
     {
       "id": "news-35f89ed07b1b",
       "title": "ちいかわ 「くりまんじゅう」のだし割りを自宅で再現できる日本酒セットが 発売 | ニコニコニュース",
