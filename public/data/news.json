@@ -1,7 +1,17 @@
 {
-  "lastUpdated": "2026-12-26T19:58:41.826Z",
+  "lastUpdated": "2026-12-26T23:32:11.621Z",
   "totalArticles": 2000,
   "articles": [
+    {
+      "id": "news-7a13b20dd9a8",
+      "title": "ちいかわ 恵方巻が初登場 セブン-イレブン2027年節分メニュー - Yahoo! JAPAN",
+      "url": "https://article.yahoo.co.jp/detail/b8e6c65afe57591399d6cf213cfbeb3717bb981e",
+      "source": "article.yahoo.co.jp",
+      "publishedAt": "2026-12-26T18:57:22.000Z",
+      "summary": "ちいかわ たちがギャル姿に「9090」 コラボ 第2弾 発売 ちいかわ パークで新 ... サンリオピューロランドで年末年始 イベント 来年のえとを踏まえた企画も.",
+      "category": "goods",
+      "tags": []
+    },
     {
       "id": "news-b481cd8ec2ef",
       "title": "ちいかわ クリスマスマーケットグッズ受注販売スタート！会場に行けなかった人も購入可能に",
@@ -22,6 +32,18 @@
       "category": "event",
       "tags": [
         "パン"
+      ]
+    },
+    {
+      "id": "news-584738ac2873",
+      "title": "「アニメ ちいかわ ヤーッ!!グミ」のYahoo!リアルタイム検索 - X（旧Twitter）をリアルタイム検索",
+      "url": "https://search.yahoo.co.jp/realtime/search?ei=UTF-8&md=r&rkf=1&ifr=tl_unit&p=%E3%82%A2%E3%83%8B%E3%83%A1%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%20%E3%83%A4%E3%83%BC%E3%83%83!!%E3%82%B0%E3%83%9F",
+      "source": "search.yahoo.co.jp",
+      "publishedAt": "2026-12-26T15:48:58.000Z",
+      "summary": "2026年12月21日 発売 アニメ ちいかわ ヤーッ!! ... 3 11月30日(月) 21:43. メニューを開く. # ちいかわ 新商品 『アニメ『 ちいかわ 』 ヤーッ！",
+      "category": "anime",
+      "tags": [
+        "アニメ"
       ]
     },
     {
@@ -21957,31 +21979,6 @@
       "category": "collab",
       "tags": [
         "映画"
-      ]
-    },
-    {
-      "id": "news-7c7a1028c003",
-      "title": "【画像】『 ちいかわ 』シーサーのつらい涙にもらい泣き。苦悩を救った意外なキャラの“深い一言”と ...",
-      "url": "https://www.huffingtonpost.jp/entry/story_jp_6acb305ee4b07a91872136a0?utm_hp_ref=yahoo",
-      "source": "huffingtonpost.jp",
-      "publishedAt": "2026-10-12T04:47:16.000Z",
-      "summary": "【画像】『 ちいかわ 』×くら寿司 コラボ 中止⇨ナガノさん“くら寿司愛”過去作発掘「悲しいわ」ファン ...",
-      "category": "other",
-      "tags": [
-        "シーサー"
-      ]
-    },
-    {
-      "id": "news-d7e49e26d990",
-      "title": "「 ちいかわ クリスマスマーケット」開催、11月24日から フードマーケット＆限定オリジナルグッズも",
-      "url": "https://www.cinemacafe.net/article/2026/10/12/113264.html",
-      "source": "cinemacafe.net",
-      "publishedAt": "2026-10-12T04:24:51.000Z",
-      "summary": "ちいかわ 映画 ちいかわ 人魚の島のひみつ. この記事の ... 発売 予約受付中. 最新ニュース 2026.10.5 Mon 19:00 ...",
-      "category": "event",
-      "tags": [
-        "食品",
-        "限定"
       ]
     }
   ]
