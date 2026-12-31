@@ -1,7 +1,19 @@
 {
   "year": "2026",
-  "totalArticles": 4575,
+  "totalArticles": 4576,
   "articles": [
+    {
+      "id": "news-e0c192f98b56",
+      "title": "ちいかわ パークのクリスマスが11．20開始！ 限定衣装のグリーティングや新グッズを展開",
+      "url": "https://news.yahoo.co.jp/articles/791bcc55eddfcda03d9e34d95c2ababb81f2b08c",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-10-14T02:50:37.000Z",
+      "summary": "期間限定 企画を実施。期間 ... 『 ちいかわ 』×「GU」が コラボ ！ 第1弾はおでかけ着、第2弾はルームウェアが登場 「 ちいかわ ぽけっと」第4弾グッズ 発売 へ！",
+      "category": "goods",
+      "tags": [
+        "限定"
+      ]
+    },
     {
       "id": "news-dbc5afa2fc99",
       "title": "コロネになった「 ちいかわ 」たちのマスコットが10月15日 発売 ！ぐるぐる巻かれ - Yahoo!ニュース",

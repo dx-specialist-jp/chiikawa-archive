@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T21:54:01.589Z",
+  "lastUpdated": "2026-12-31T05:31:00.654Z",
   "totalArticles": 2000,
   "articles": [
     {
@@ -46,6 +46,18 @@
       "summary": "ちいかわ コレクション⑨ セブン コラボ . 2026-12-30 04:10:41. テーマ ... ノートも 発売 日から結構経ってからゲット。 コラボ 商品楽しんだ ピンクハート.",
       "category": "collab",
       "tags": []
+    },
+    {
+      "id": "news-cc5958ed4d71",
+      "title": "神奈川県の ちいかわ ポップアップストア・ イベント | 討伐ナビ",
+      "url": "https://toubatsu.jp/schedule?pref=14",
+      "source": "toubatsu.jp",
+      "publishedAt": "2026-12-30T12:38:50.000Z",
+      "summary": "神奈川県で開かれる ちいかわ のPOP UP（ポップアップストア） コラボ などの イベント を、期間と会場つきでまとめています。",
+      "category": "event",
+      "tags": [
+        "ポップアップ"
+      ]
     },
     {
       "id": "news-1dc4742fe2aa",
@@ -21909,18 +21921,6 @@
       "category": "goods",
       "tags": [
         "ポップアップ",
-        "限定"
-      ]
-    },
-    {
-      "id": "news-e0c192f98b56",
-      "title": "ちいかわ パークのクリスマスが11．20開始！ 限定衣装のグリーティングや新グッズを展開",
-      "url": "https://news.yahoo.co.jp/articles/791bcc55eddfcda03d9e34d95c2ababb81f2b08c",
-      "source": "news.yahoo.co.jp",
-      "publishedAt": "2026-10-14T02:50:37.000Z",
-      "summary": "期間限定 企画を実施。期間 ... 『 ちいかわ 』×「GU」が コラボ ！ 第1弾はおでかけ着、第2弾はルームウェアが登場 「 ちいかわ ぽけっと」第4弾グッズ 発売 へ！",
-      "category": "goods",
-      "tags": [
         "限定"
       ]
     }
