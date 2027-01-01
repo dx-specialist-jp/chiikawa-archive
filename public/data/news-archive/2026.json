@@ -1,7 +1,90 @@
 {
   "year": "2026",
-  "totalArticles": 4581,
+  "totalArticles": 4588,
   "articles": [
+    {
+      "id": "news-d8f4b44d1880",
+      "title": "強くなったハチワレ＆強くなったうさぎ＆あのこ「まじかる ちいかわ 」巨大ぬいぐるみが登場",
+      "url": "https://www.asahi.com/and/entertainment/16964055",
+      "source": "asahi.com",
+      "publishedAt": "2026-10-14T07:55:17.000Z",
+      "summary": "ちいかわマーケット で始まっている。 くりまんじゅうだらけのオンラインくじが登場！「 ちいかわ くりまんじゅうだらけくじ」 発売 9月24日から. 「 ちいかわ ...",
+      "category": "goods",
+      "tags": [
+        "ハチワレ",
+        "うさぎ",
+        "ぬいぐるみ"
+      ]
+    },
+    {
+      "id": "news-29393c39ae58",
+      "title": "ちいかわ パークがクリスマス仕様に 限定衣装で11月20日より開催! - コラボ カフェ",
+      "url": "https://collabo-cafe.com/events/collabo/chiikawa-event-chiikawa-park-christmas-2026/",
+      "source": "collabo-cafe.com",
+      "publishedAt": "2026-10-14T07:50:13.000Z",
+      "summary": "クリスマス限定衣装の ちいかわ たちが登場するグリーティングや、 新商品 の 発売 、SNSハッシュタグキャンペーンが行われます。 コラボ カフェ.com 公式アプリ ...",
+      "category": "collab",
+      "tags": [
+        "限定"
+      ]
+    },
+    {
+      "id": "news-2d141074f1fc",
+      "title": "登場キャラの半数が言葉を話さない映画「 ちいかわ 」…耳が聞こえない漫画家 - まいどなニュース",
+      "url": "https://maidonanews.jp/article/16957408",
+      "source": "maidonanews.jp",
+      "publishedAt": "2026-10-14T05:10:39.000Z",
+      "summary": "ちいかわ 人魚の島のひみつ』（以下、映画「 ちいかわ 」） ... 発売 中✨ (@usasa21) August 31, 2026. 続きを読む. X",
+      "category": "manga",
+      "tags": [
+        "映画",
+        "漫画"
+      ]
+    },
+    {
+      "id": "news-20f96caa9f9b",
+      "title": "『 ちいかわ 』公式ショップの配送料が沖縄4070円で《高すぎ》とファン悲鳴も物流のプロが ...",
+      "url": "https://article.auone.jp/f9eb791d-0311-487d-ae8f-2bcf31074906",
+      "source": "article.auone.jp",
+      "publishedAt": "2026-10-14T05:06:07.000Z",
+      "summary": "ちいかわマーケット 』で10月2日、ハロウィンモチーフ商品などが新たに 発売 ... 「エンタメグッズでは、 新商品発売 時や映画公開などの イベント 時に需要が10 ...",
+      "category": "other",
+      "tags": []
+    },
+    {
+      "id": "news-5cdf4ddb22ea",
+      "title": "ちいかわ 公式ショップの沖縄送料4070円、物流のプロが語る妥当性の背景 - ライブドアニュース",
+      "url": "https://news.livedoor.com/topics/detail/32560431/",
+      "source": "news.livedoor.com",
+      "publishedAt": "2026-10-14T04:33:06.000Z",
+      "summary": "ちいかわ 』の公式オンラインショップ『 ちいかわマーケット 』で10月2日、ハロウィンモチーフ商品などが新たに 発売 ... 新商品 を ...",
+      "category": "other",
+      "tags": []
+    },
+    {
+      "id": "news-47f2c14291fe",
+      "title": "クリスマス衣装の ちいかわ たちに会える！池袋「 ちいかわ パーク」が冬限定の装飾に",
+      "url": "https://report.iko-yo.net/articles/34594",
+      "source": "report.iko-yo.net",
+      "publishedAt": "2026-10-14T04:26:26.000Z",
+      "summary": "限定衣装の ちいかわ たちと特別グリーティング SNS投稿でオリジナルステッカーが ...",
+      "category": "goods",
+      "tags": [
+        "限定"
+      ]
+    },
+    {
+      "id": "news-92ca8180a9a4",
+      "title": "『 ちいかわ 』限定エコバッグが登場。水に強く汚れにくい素材で、買い物やプールなどのお出かけ ...",
+      "url": "http://news.dengeki.com/article/202610/90865",
+      "source": "news.dengeki.com",
+      "publishedAt": "2026-10-14T04:21:35.000Z",
+      "summary": "発売 # ちいかわ . — ちいかわ グッズ公式 (@chiikawa_kouhou) October 13 ... 『FINAL FANTASY XI』との コラボイベント をはじめ、最新情報や企画記事を ...",
+      "category": "goods",
+      "tags": [
+        "限定"
+      ]
+    },
     {
       "id": "news-24b9a856b5b6",
       "title": "ちいかわ パークがクリスマス仕様に！ 限定衣装の ちいかわ たちに会える＆冬の新グッズも - 推し楽",
