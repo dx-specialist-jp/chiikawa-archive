@@ -1,7 +1,55 @@
 {
   "year": "2026",
-  "totalArticles": 4588,
+  "totalArticles": 4592,
   "articles": [
+    {
+      "id": "news-7fcb9f116108",
+      "title": "【週末アニメ映画ランキング】「映画 ちいかわ 」首位復帰、興行収入179億円突破 「ガルパン ...",
+      "url": "https://anime.eiga.com/news/column/eiga_ranking/127635/",
+      "source": "anime.eiga.com",
+      "publishedAt": "2026-10-14T10:40:57.000Z",
+      "summary": "作品情報. 映画 ちいかわ 人魚の島のひみつ ... イベント 予定",
+      "category": "anime",
+      "tags": [
+        "パン",
+        "映画",
+        "アニメ"
+      ]
+    },
+    {
+      "id": "news-46a4453e489d",
+      "title": "「 ちいかわ パーク」クリスマス イベント 開催 限定衣装の ちいかわ たち登場、 新商品 も11月24日 発売",
+      "url": "https://japan.storm.mg/articles/1172137",
+      "source": "japan.storm.mg",
+      "publishedAt": "2026-10-14T10:35:10.000Z",
+      "summary": "ちいかわ パーク」（東京都豊島区）は、2026年11月20日から12月25日までの 期間限定 ... ちいかわ たち登場、 新商品 も11月24日 発売 . 2026-10-14 12:29. 黃信維（コウ ...",
+      "category": "event",
+      "tags": [
+        "限定"
+      ]
+    },
+    {
+      "id": "news-8eb18d6b7d1b",
+      "title": "コロネになった「 ちいかわ 」たちのマスコットが10月15日 発売 ！ぐるぐる巻かれ - インサイド",
+      "url": "https://s.inside-games.jp/article/img/2026/10/14/189221/1793532.html",
+      "source": "s.inside-games.jp",
+      "publishedAt": "2026-10-14T10:09:41.000Z",
+      "summary": "ちいかわ ベーカリー コロネなマスコット（全8種）」が10月15日11時より ちいかわマーケット にて 発売 ！ ... GUで ...",
+      "category": "goods",
+      "tags": [
+        "ぬいぐるみ"
+      ]
+    },
+    {
+      "id": "news-35d2fdabd131",
+      "title": "しまむらパークで「 ちいかわ 」グッズが本日10月14日12時より販売！ふわっと光る「あのこ」の ...",
+      "url": "https://www.inside-games.jp/article/img/2026/10/14/189217/1793527.html",
+      "source": "inside-games.jp",
+      "publishedAt": "2026-10-14T08:51:11.000Z",
+      "summary": "関連ニュース. GUで ... コロネになった「 ちいかわ 」たちのマスコットが10月15日 発売 ！ぐるぐる巻 ...",
+      "category": "collab",
+      "tags": []
+    },
     {
       "id": "news-d8f4b44d1880",
       "title": "強くなったハチワレ＆強くなったうさぎ＆あのこ「まじかる ちいかわ 」巨大ぬいぐるみが登場",
