@@ -1,7 +1,46 @@
 {
   "year": "2026",
-  "totalArticles": 4601,
+  "totalArticles": 4604,
   "articles": [
+    {
+      "id": "news-38187740058f",
+      "title": "「 ちいかわ 」トイザらス限定エコバッグにAmazonのタブレットも！ 子ども向け商品含む 新商品 が ...",
+      "url": "https://cho-animedia.jp/article/2026/10/14/63910.html",
+      "source": "cho-animedia.jp",
+      "publishedAt": "2026-10-14T15:06:53.000Z",
+      "summary": "『 ちいかわ 』 新商品 のうちトイザらス限定の「エコバッグ」、Amazonの「キッズ タブレット」は現在 発売 中。「ひみつのラブリーボックス」、「マジックねんど」は ...",
+      "category": "goods",
+      "tags": [
+        "限定"
+      ]
+    },
+    {
+      "id": "news-146396bffb3d",
+      "title": "強くなったハチワレ＆強くなったうさぎ＆あのこ「まじかる ちいかわ 」巨大ぬいぐるみが登場",
+      "url": "https://news.yahoo.co.jp/articles/84c6af86024b852c7a9e210ee3ba557eb41d0b6b",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2026-10-14T13:43:50.000Z",
+      "summary": "まじかる ちいかわ ふんわりもっちり ごろりん抱きぬいぐるみ」の受注予約が ちいかわマーケット で始まっている。【写真】強くなったうさぎ「まじかる ちいかわ ...",
+      "category": "goods",
+      "tags": [
+        "ハチワレ",
+        "うさぎ",
+        "ぬいぐるみ"
+      ]
+    },
+    {
+      "id": "news-10d3d45e0679",
+      "title": "”言わないよねェッ”「まじかる ちいかわ 」強くなったハチワレ＆うさぎ、あのこが全長70cm超の ...",
+      "url": "https://animeanime.jp/article/2026/10/14/103780.html",
+      "source": "animeanime.jp",
+      "publishedAt": "2026-10-14T13:34:42.000Z",
+      "summary": "『 ちいかわ 』より、「強くなったハチワレ」「強くなったうさぎ」「あのこ」の巨大な抱きぬいぐるみが登場。公式WEB SHOP「 ちいかわマーケット 」にて、2026 ...",
+      "category": "other",
+      "tags": [
+        "ハチワレ",
+        "うさぎ"
+      ]
+    },
     {
       "id": "news-64a741a21d5e",
       "title": "中国人がわざわざ日本に観に来る熱狂ぶり…｢映画 ちいかわ ｣が中華圏の若者に刺さる\"日本とは ...",

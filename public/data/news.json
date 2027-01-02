@@ -1,7 +1,27 @@
 {
-  "lastUpdated": "2027-01-01T22:00:54.595Z",
+  "lastUpdated": "2027-01-02T05:18:47.280Z",
   "totalArticles": 2000,
   "articles": [
+    {
+      "id": "news-b78c14c5f571",
+      "title": "2027 - ちいかわ @にゅーす ちいかわ ニュースまとめサイト",
+      "url": "https://chiikawapark.com/date/2027/",
+      "source": "chiikawapark.com",
+      "publishedAt": "2027-01-02T02:24:21.000Z",
+      "summary": "ショップ. New【 ちいかわマーケット 】5円なうさぎマスコットプレゼントいつから？2027年お正月限定ノベルティ.",
+      "category": "other",
+      "tags": []
+    },
+    {
+      "id": "news-e5979c8f0168",
+      "title": "【 ちいかわ パーク】2027年1月2日より「 ちいかわ おみくじ」が登場！新年の運試しにチャレンジ",
+      "url": "https://chiikawapark.com/events/21041/",
+      "source": "chiikawapark.com",
+      "publishedAt": "2027-01-02T01:10:16.000Z",
+      "summary": "ちいかわ 私論」が 発売 . 投稿日: 2026年12月31日. 今月の イベント 情報. 【1月開催分】「 ちいかわ POP UP STORE」「まじかる ちいかわ 」「シーサーのおみやげやさん ...",
+      "category": "goods",
+      "tags": []
+    },
     {
       "id": "news-4ac565740a6d",
       "title": "ちいかわ くら寿司 コラボ 寿司皿 4種セット ハチワレ うさぎ モモンガ くりまんじゅう みんな ...",
@@ -26,6 +46,18 @@
       "summary": "ちいかわ ぽけっと（ちいぽけ）の最新攻略情報まとめ。 イベント 、衣装データを最速更新！ ちいかわ ...",
       "category": "other",
       "tags": []
+    },
+    {
+      "id": "news-90793bf6e374",
+      "title": "「 ちいかわ 映画 コラボ 商品」の検索結果 - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/search?p=%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%20%E6%98%A0%E7%94%BB%20%E3%82%B3%E3%83%A9%E3%83%9C%E5%95%86%E5%93%81&ei=utf-8&rs=1",
+      "source": "news.yahoo.co.jp",
+      "publishedAt": "2027-01-01T14:48:10.000Z",
+      "summary": "7月19日から順次 発売 中の「セブン-イレブン×映画 ちいかわ 」 コラボ 商品シリーズが、ファンの間で早くも大きな話題を呼んでいます。今回グル… MonoMax Webライフ ...",
+      "category": "collab",
+      "tags": [
+        "映画"
+      ]
     },
     {
       "id": "news-cb3783fa2761",
@@ -21867,45 +21899,6 @@
         "アニメ",
         "ポップアップ",
         "限定"
-      ]
-    },
-    {
-      "id": "news-38187740058f",
-      "title": "「 ちいかわ 」トイザらス限定エコバッグにAmazonのタブレットも！ 子ども向け商品含む 新商品 が ...",
-      "url": "https://cho-animedia.jp/article/2026/10/14/63910.html",
-      "source": "cho-animedia.jp",
-      "publishedAt": "2026-10-14T15:06:53.000Z",
-      "summary": "『 ちいかわ 』 新商品 のうちトイザらス限定の「エコバッグ」、Amazonの「キッズ タブレット」は現在 発売 中。「ひみつのラブリーボックス」、「マジックねんど」は ...",
-      "category": "goods",
-      "tags": [
-        "限定"
-      ]
-    },
-    {
-      "id": "news-146396bffb3d",
-      "title": "強くなったハチワレ＆強くなったうさぎ＆あのこ「まじかる ちいかわ 」巨大ぬいぐるみが登場",
-      "url": "https://news.yahoo.co.jp/articles/84c6af86024b852c7a9e210ee3ba557eb41d0b6b",
-      "source": "news.yahoo.co.jp",
-      "publishedAt": "2026-10-14T13:43:50.000Z",
-      "summary": "まじかる ちいかわ ふんわりもっちり ごろりん抱きぬいぐるみ」の受注予約が ちいかわマーケット で始まっている。【写真】強くなったうさぎ「まじかる ちいかわ ...",
-      "category": "goods",
-      "tags": [
-        "ハチワレ",
-        "うさぎ",
-        "ぬいぐるみ"
-      ]
-    },
-    {
-      "id": "news-10d3d45e0679",
-      "title": "”言わないよねェッ”「まじかる ちいかわ 」強くなったハチワレ＆うさぎ、あのこが全長70cm超の ...",
-      "url": "https://animeanime.jp/article/2026/10/14/103780.html",
-      "source": "animeanime.jp",
-      "publishedAt": "2026-10-14T13:34:42.000Z",
-      "summary": "『 ちいかわ 』より、「強くなったハチワレ」「強くなったうさぎ」「あのこ」の巨大な抱きぬいぐるみが登場。公式WEB SHOP「 ちいかわマーケット 」にて、2026 ...",
-      "category": "other",
-      "tags": [
-        "ハチワレ",
-        "うさぎ"
       ]
     }
   ]
